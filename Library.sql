@@ -6526,6 +6526,7 @@ INSERT INTO "books" VALUES(3542,'Histoire de l''Architecture','1|1717',11,'Que s
 INSERT INTO "books" VALUES(3543,'Histoire de la littérature allemande','1|1718',5,'',139,1);
 INSERT INTO "books" VALUES(3544,'Rameau','1|1719',22,'',139,1);
 INSERT INTO "books" VALUES(3545,'Commentarius in sancta Jesu Christi Evangelia','1|1720',644,'Édition expurgée (?)',144,1);
+INSERT INTO "books" VALUES(3546,'Histoires de rire de A à Z','collective',59,'4000 histoires drôles 350 mots d''auteurs de Pierre Dac à Oscar Wilde',44,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
