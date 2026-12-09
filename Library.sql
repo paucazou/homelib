@@ -1746,6 +1746,12 @@ INSERT INTO "authors" VALUES(1740,'Antonio G.','Solalinde');
 INSERT INTO "authors" VALUES(1741,'Marion','Zimmer Bradley');
 INSERT INTO "authors" VALUES(1742,'Charles','Péguy');
 INSERT INTO "authors" VALUES(1743,'Théodore','Roland de Bussy');
+INSERT INTO "authors" VALUES(1744,'Ferdinand','Foch');
+INSERT INTO "authors" VALUES(1745,'Romano','Guardini');
+INSERT INTO "authors" VALUES(1746,'Étienne','Gilson');
+INSERT INTO "authors" VALUES(1747,'Charles','Borromée (saint)');
+INSERT INTO "authors" VALUES(1748,'Guillermo','Díaz-Plaja');
+INSERT INTO "authors" VALUES(1749,'J.','Touzard');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6720,6 +6726,48 @@ Alger, 1874',147,1);
 INSERT INTO "books" VALUES(3612,'Poésies de Casimir Delavigne','1|1442',42,'Nouvelle édition, seule complète
 Messéniennes, Chants populaires, Poésies diverses, Derniers chants, Poèmes, Ballades sur l''Italie
 Paris, 1854',147,1);
+INSERT INTO "books" VALUES(3613,'Mémoires pour servir à l''histoire de la guerre de 1914-1918','1|1744',106,'Deux tomes : I et II
+Avec gravures et cartes
+Paris, 1931, 36e mille',148,2);
+INSERT INTO "books" VALUES(3614,'Vie de Jésus','1|789',24,'Collection « L''Histoire »
+Soixante-deuxième mille',148,1);
+INSERT INTO "books" VALUES(3615,'Vingt discours de saint Charles Borromée à des religieuses','1|1747',446,'Roulers (Belgique), Jules De Meester, imprimeur-éditeur, 1910',148,1);
+INSERT INTO "books" VALUES(3616,'Le Seigneur','1|1745',383,'Deux tomes : I et II',148,2);
+INSERT INTO "books" VALUES(3617,'L''Être et l''Essence','1|1746',654,'Collection « Problèmes et controverses »
+Librairie philosophique J. Vrin
+Paris, 1948',148,1);
+INSERT INTO "books" VALUES(3618,'La poesía lírica española','1|1748',655,'En espagnol
+Colección Labor
+Segunda edición',148,1);
+INSERT INTO "books" VALUES(3619,'La Messe, présence du sacrifice de la Croix','1|1182',99,'Collection « Textes et études théologiques »',148,1);
+INSERT INTO "books" VALUES(3620,'Histoire de la société domestique chez tous les peuples anciens et modernes','1|1263',493,'Ou influence du christianisme sur la famille
+Deux tomes : I et II, réunis en un seul volume
+Paris, 1844',148,1);
+INSERT INTO "books" VALUES(3621,'Grammaire hébraïque abrégée','1|1749',656,'Précédée de premiers éléments accompagnés d''exercices, à l''usage des commençants
+Septième édition
+Librairie Lecoffre, J. Gabalda et fils
+Paris, 1932',148,1);
+INSERT INTO "books" VALUES(3622,'The Works of William Shakspeare','1|252',657,'En anglais
+With a memoir, glossary, etc.
+Texte établi d''après le First Folio et les quartos, par l''éditeur des « Chandos Classics »
+Londres et New York',148,1);
+INSERT INTO "books" VALUES(3623,'Les Perfections divines','1|1727',195,'Extrait de l''ouvrage « Dieu, son existence et sa nature »
+1937
+Éditeur non nommé : emblème « Beau Chesne Croit » de Beauchesne',148,1);
+INSERT INTO "books" VALUES(3624,'Théologie de l''Église','1|1182',99,'Collection « Textes et études théologiques »',148,1);
+INSERT INTO "books" VALUES(3625,'Le Sens du mystère et le clair-obscur intellectuel','1|1727',99,'Nature et surnaturel
+Bibliothèque française de philosophie, troisième série
+Paris, 1934',148,1);
+INSERT INTO "books" VALUES(3626,'Rituale Romanum','collective',15,'En latin
+Édition conforme au Code de droit canonique, ordonnée et augmentée par Pie XII
+Editio octava juxta primam vaticanam post typicam
+Tours, Mame',148,1);
+INSERT INTO "books" VALUES(3627,'Le Rite et l''Homme','1|1739',246,'Collection « Lex orandi »',148,1);
+INSERT INTO "books" VALUES(3628,'La Vie de la liturgie','1|1739',246,'Collection « Lex orandi »',148,1);
+INSERT INTO "books" VALUES(3629,'Histoire du Christ','1|362',658,'Traduction française de Paul-Henri Michel
+Paris, 1930
+Tampon d''école en partie effacé',148,1);
+INSERT INTO "books" VALUES(3630,'Conférences aux Filles de la Charité','1|1385',659,'Paris, 140 rue du Bac (Sœurs de Saint Vincent de Paul), 1952',148,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -7854,6 +7902,9 @@ INSERT INTO "books_backup" VALUES(2792,'Oeuvres de Bossuet','1|286',562,'Incompl
 11 : Controverses et correspondances',48,6);
 INSERT INTO "books_backup" VALUES(3580,'Lettres','1|1172',145,'Bilingue latin-français
 Tome III uniquement : livres VII à IX',146,1);
+INSERT INTO "books_backup" VALUES(3623,'Les Perfections divines','1|1727',195,'Extrait de l''ouvrage « Dieu, son existence et sa nature »
+1936
+Éditeur non nommé : emblème « Beau Chesne Croit » de Beauchesne',148,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
@@ -8809,5 +8860,11 @@ INSERT INTO "publisher" VALUES(650,'Desclée');
 INSERT INTO "publisher" VALUES(651,'Collins'' Clear-Type Press');
 INSERT INTO "publisher" VALUES(652,'Jiménez-Fraud');
 INSERT INTO "publisher" VALUES(653,'A. Jourdan');
+INSERT INTO "publisher" VALUES(654,'Vrin');
+INSERT INTO "publisher" VALUES(655,'Editorial Labor');
+INSERT INTO "publisher" VALUES(656,'Gabalda');
+INSERT INTO "publisher" VALUES(657,'Frederick Warne');
+INSERT INTO "publisher" VALUES(658,'Payot');
+INSERT INTO "publisher" VALUES(659,'Filles de la Charité');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
