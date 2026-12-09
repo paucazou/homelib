@@ -1742,6 +1742,10 @@ INSERT INTO "authors" VALUES(1736,'Xavier','Léon-Dufour');
 INSERT INTO "authors" VALUES(1737,'Richard','Challoner');
 INSERT INTO "authors" VALUES(1738,'Meïr Halevi','Letteris');
 INSERT INTO "authors" VALUES(1739,'Louis','Bouyer');
+INSERT INTO "authors" VALUES(1740,'Antonio G.','Solalinde');
+INSERT INTO "authors" VALUES(1741,'Marion','Zimmer Bradley');
+INSERT INTO "authors" VALUES(1742,'Charles','Péguy');
+INSERT INTO "authors" VALUES(1743,'Théodore','Roland de Bussy');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6695,6 +6699,27 @@ Illustrations de l''abbé Douillard, architecte
 Troisième édition, revue et augmentée
 Paris, 1890
 Cachet « Georges Gaillard, prêtre »',147,4);
+INSERT INTO "books" VALUES(3606,'Progrès de l''âme dans la vie spirituelle','1|1192',471,'Traduit de l''anglais par F. de Bernhardt
+Quatrième édition
+Paris, 1859',147,1);
+INSERT INTO "books" VALUES(3607,'The Poetical Works of John Keats','1|379',651,'En anglais
+Illustré par A. A. Dixon
+Londres et Glasgow',147,1);
+INSERT INTO "books" VALUES(3608,'Cien romances escogidos','1|1740',652,'En espagnol
+Sélection et prologue d''Antonio G. Solalinde
+Colección Granada, Madrid
+Tampon d''une bibliothèque de séminaire, Rabat-Souissi',147,1);
+INSERT INTO "books" VALUES(3609,'Les Dames du Lac','1|1741',51,'Tome I uniquement
+Traduit de l''américain par Brigitte Chabrol
+Pygmalion - Gérard Watelet',147,1);
+INSERT INTO "books" VALUES(3610,'Œuvres poétiques complètes','1|1742',20,'La Pléiade
+Introduction de François Porché, chronologie par Pierre Péguy, notes par Marcel Péguy',147,1);
+INSERT INTO "books" VALUES(3611,'Petit dictionnaire français-arabe et arabe-français de la langue parlée en Algérie','1|1743',653,'Suivi de petites phrases usuelles en forme de dialogues
+Deuxième édition
+Alger, 1874',147,1);
+INSERT INTO "books" VALUES(3612,'Poésies de Casimir Delavigne','1|1442',42,'Nouvelle édition, seule complète
+Messéniennes, Chants populaires, Poésies diverses, Derniers chants, Poèmes, Ballades sur l''Italie
+Paris, 1854',147,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -7982,6 +8007,7 @@ INSERT INTO "boxes" VALUES(144,'Jansenius',38,1,'A');
 INSERT INTO "boxes" VALUES(145,'Lycurgue',40,2,'A');
 INSERT INTO "boxes" VALUES(146,'Callista',40,3,'A');
 INSERT INTO "boxes" VALUES(147,'Marmion',40,1,'A');
+INSERT INTO "boxes" VALUES(148,'Foch',40,4,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -8780,5 +8806,8 @@ INSERT INTO "publisher" VALUES(647,'Masson');
 INSERT INTO "publisher" VALUES(648,'Catholic Book Publishing Company');
 INSERT INTO "publisher" VALUES(649,'A. Reichart');
 INSERT INTO "publisher" VALUES(650,'Desclée');
+INSERT INTO "publisher" VALUES(651,'Collins'' Clear-Type Press');
+INSERT INTO "publisher" VALUES(652,'Jiménez-Fraud');
+INSERT INTO "publisher" VALUES(653,'A. Jourdan');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
