@@ -1735,6 +1735,13 @@ INSERT INTO "authors" VALUES(1729,'René','Girard');
 INSERT INTO "authors" VALUES(1730,'John Henry','Newman');
 INSERT INTO "authors" VALUES(1731,'Lysias','');
 INSERT INTO "authors" VALUES(1732,'Catulle','');
+INSERT INTO "authors" VALUES(1733,'A.','Hocquenghem');
+INSERT INTO "authors" VALUES(1734,'P.','Jaffard');
+INSERT INTO "authors" VALUES(1735,'R.','Chenon');
+INSERT INTO "authors" VALUES(1736,'Xavier','Léon-Dufour');
+INSERT INTO "authors" VALUES(1737,'Richard','Challoner');
+INSERT INTO "authors" VALUES(1738,'Meïr Halevi','Letteris');
+INSERT INTO "authors" VALUES(1739,'Louis','Bouyer');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6656,6 +6663,38 @@ INSERT INTO "books" VALUES(3593,'Histoire naturelle','1|1422',145,'Bilingue lati
 Livre XI uniquement',146,1);
 INSERT INTO "books" VALUES(3594,'Don Juan','1|1645',530,'Bilingue anglais-français
 Deux tomes : I et II',146,2);
+INSERT INTO "books" VALUES(3595,'Le Mal','1|1182',99,'Essai théologique
+Collection Textes et études théologiques',147,1);
+INSERT INTO "books" VALUES(3596,'Mathématiques','3|1733|1734|1735',647,'Tome 1 uniquement : éléments de calcul différentiel et intégral
+5e édition
+Collection du Conservatoire national des arts et métiers',147,1);
+INSERT INTO "books" VALUES(3597,'Le Combat spirituel','1|857',15,'Traduit de l''italien par le P. J. Brignon, jésuite
+Nouvelle édition augmentée de la Paix de l''âme, d''un Exercice de soumission et de conformité à la volonté de Dieu et d''une Méthode de l''oraison mentale
+Tours, Alfred Mame et Fils, 1874',147,1);
+INSERT INTO "books" VALUES(3598,'Vocabulaire de théologie biblique','1|1736',246,'Publié sous la direction de Xavier Léon-Dufour, avec Jean Duplacy, Augustin George, Pierre Grelot, Jacques Guillet et Marc-François Lacan
+Deuxième édition révisée et augmentée, 1970',147,1);
+INSERT INTO "books" VALUES(3599,'Les Épîtres de saint Paul','1|545',239,'Replacées dans le milieu historique des Actes des Apôtres
+Nouvelle édition
+Tomes I et II réunis en un seul volume',147,1);
+INSERT INTO "books" VALUES(3600,'Holy Bible','1|1737',648,'New Catholic Edition, en anglais
+Traduite de la Vulgate latine
+Ancien Testament : version de Douai, annotations de Mgr Challoner, psaumes traduits de la nouvelle version latine approuvée par Pie XII
+Nouveau Testament : édition de la Confraternity of Christian Doctrine
+New York',147,1);
+INSERT INTO "books" VALUES(3601,'Torah, Nevi''im u-Ketuvim','1|1738',649,'ספר תורה נביאים וכתובים
+Bible hébraïque, texte massorétique revu par Meïr Halevi Letteris
+En hébreu
+Vienne, 1874 (5634)',147,1);
+INSERT INTO "books" VALUES(3602,'Œuvres spirituelles','1|1216',462,'Coédition P. Lethielleux - Maredsous
+Reliure toile verte',147,1);
+INSERT INTO "books" VALUES(3603,'Dictionnaire théologique','1|1739',650,'',147,1);
+INSERT INTO "books" VALUES(3604,'Des choses cachées depuis la fondation du monde','1|1729',56,'',147,1);
+INSERT INTO "books" VALUES(3605,'Les Livres saints et la critique rationaliste','1|944',561,'Histoire et réfutation des objections des incrédules contre les Saintes Écritures
+Quatre tomes, numérotés de I à IV
+Illustrations de l''abbé Douillard, architecte
+Troisième édition, revue et augmentée
+Paris, 1890
+Cachet « Georges Gaillard, prêtre »',147,4);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8737,5 +8776,9 @@ INSERT INTO "publisher" VALUES(643,'André Bonne');
 INSERT INTO "publisher" VALUES(644,'Serstevens');
 INSERT INTO "publisher" VALUES(645,'Éditions du Centurion');
 INSERT INTO "publisher" VALUES(646,'H. Goemaere');
+INSERT INTO "publisher" VALUES(647,'Masson');
+INSERT INTO "publisher" VALUES(648,'Catholic Book Publishing Company');
+INSERT INTO "publisher" VALUES(649,'A. Reichart');
+INSERT INTO "publisher" VALUES(650,'Desclée');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
