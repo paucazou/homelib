@@ -7942,6 +7942,7 @@ INSERT INTO "boxes" VALUES(143,'Valiant',39,7,'A');
 INSERT INTO "boxes" VALUES(144,'Jansenius',38,1,'A');
 INSERT INTO "boxes" VALUES(145,'Lycurgue',40,2,'A');
 INSERT INTO "boxes" VALUES(146,'Callista',40,3,'A');
+INSERT INTO "boxes" VALUES(147,'Marmion',40,1,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
