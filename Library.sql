@@ -1723,6 +1723,14 @@ INSERT INTO "authors" VALUES(1717,'Jean-Charles','Moreux');
 INSERT INTO "authors" VALUES(1718,'G.','Bianquis');
 INSERT INTO "authors" VALUES(1719,'Jean','Malignon');
 INSERT INTO "authors" VALUES(1720,'Cornelius','Jansen');
+INSERT INTO "authors" VALUES(1721,'Pindare','');
+INSERT INTO "authors" VALUES(1722,'Ménandre','');
+INSERT INTO "authors" VALUES(1723,'Tibulle','');
+INSERT INTO "authors" VALUES(1724,'Lycurgue','');
+INSERT INTO "authors" VALUES(1725,'Saint','Jérôme');
+INSERT INTO "authors" VALUES(1726,'Paul','Valéry');
+INSERT INTO "authors" VALUES(1727,'Réginald','Garrigou-Lagrange');
+INSERT INTO "authors" VALUES(1728,'Guy','Rachet');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6527,6 +6535,70 @@ INSERT INTO "books" VALUES(3543,'Histoire de la littérature allemande','1|1718'
 INSERT INTO "books" VALUES(3544,'Rameau','1|1719',22,'',139,1);
 INSERT INTO "books" VALUES(3545,'Commentarius in sancta Jesu Christi Evangelia','1|1720',644,'Édition expurgée (?)',144,1);
 INSERT INTO "books" VALUES(3546,'Histoires de rire de A à Z','collective',59,'4000 histoires drôles 350 mots d''auteurs de Pierre Dac à Oscar Wilde',44,1);
+INSERT INTO "books" VALUES(3547,'Les Médailles d''argile','1|215',91,'Poèmes',145,1);
+INSERT INTO "books" VALUES(3548,'Traités philosophiques','1|1072',26,'Tome II uniquement :
+La Providence
+Petites pièces de vers
+La Brièveté de la vie
+Fantaisie sur la mort de Claude
+La Clémence
+Le Bonheur
+La Constance du sage
+La Tranquillité de l''âme
+La Retraite
+Texte établi, traduit et annoté par François et Pierre Richard',145,1);
+INSERT INTO "books" VALUES(3549,'Monsieur Teste','1|1726',20,'30e édition',145,1);
+INSERT INTO "books" VALUES(3550,'Archéologie de la Grèce préhistorique','1|1728',199,'Troie, Mycènes, Cnossos
+Marabout Université',145,1);
+INSERT INTO "books" VALUES(3551,'Perfection chrétienne et contemplation','1|1727',459,'selon S. Thomas d''Aquin et S. Jean de la Croix
+Deux tomes :
+I : troisième édition
+II : deuxième édition',145,2);
+INSERT INTO "books" VALUES(3552,'Les Élégies de Duino - Les Sonnets à Orphée','1|363',186,'Bilingue allemand-français
+Collection bilingue',145,1);
+INSERT INTO "books" VALUES(3553,'Olympiques','1|1721',145,'Bilingue grec-français',145,1);
+INSERT INTO "books" VALUES(3554,'Discours','1|1509',145,'Bilingue grec-français
+Deux tomes : I et III',145,2);
+INSERT INTO "books" VALUES(3555,'Les Lois','1|333',145,'Bilingue grec-français
+Trois tomes :
+Tome XI, 1re partie : livres I-II
+Tome XI, 2e partie : livres III-VI
+Tome XII, 1re partie : livres VII-X',145,3);
+INSERT INTO "books" VALUES(3556,'La République','1|333',145,'Bilingue grec-français
+Trois tomes :
+Tome VI : livres I-III
+Tome VII, 1re partie : livres IV-VII
+Tome VII, 2e partie : livres VIII-X',145,3);
+INSERT INTO "books" VALUES(3557,'Timée - Critias','1|333',145,'Bilingue grec-français',145,1);
+INSERT INTO "books" VALUES(3558,'Le Dyscolos','1|1722',145,'Bilingue grec-français',145,1);
+INSERT INTO "books" VALUES(3559,'L''Apocoloquintose du divin Claude','1|1072',145,'Bilingue latin-français',145,1);
+INSERT INTO "books" VALUES(3560,'La Guerre civile','1|1454',145,'La Pharsale
+Bilingue latin-français',145,1);
+INSERT INTO "books" VALUES(3561,'La Conjuration de Catilina - La Guerre de Jugurtha - Fragments des Histoires','1|1406',145,'Bilingue latin-français',145,1);
+INSERT INTO "books" VALUES(3562,'Mimes','1|1159',145,'Bilingue grec-français',145,1);
+INSERT INTO "books" VALUES(3563,'Héraclès - Les Suppliantes - Ion','1|334',145,'Bilingue grec-français
+Tome 3 de l''oeuvre d''Euripide',145,1);
+INSERT INTO "books" VALUES(3564,'Épigrammes - Hymnes','1|1158',145,'Bilingue grec-français',145,1);
+INSERT INTO "books" VALUES(3565,'Comédies','1|1448',145,'Bilingue latin-français
+Trois tomes :
+I : Andrienne, Eunuque
+II : Heautontimoroumenos, Phormion
+III : Hécyre, Adelphes',145,3);
+INSERT INTO "books" VALUES(3566,'Élégies','1|1723',145,'Bilingue latin-français',145,1);
+INSERT INTO "books" VALUES(3567,'Panégyriques latins','collective',145,'Bilingue latin-français
+Deux tomes :
+I : panégyriques I à V
+II : panégyriques VI à X',145,2);
+INSERT INTO "books" VALUES(3568,'Lettres','1|1725',145,'Bilingue latin-français
+Deux tomes : I et III',145,2);
+INSERT INTO "books" VALUES(3569,'Tragédies','2|1072|444',145,'Œdipe
+Agamemnon
+Thyeste
+Hercule sur l''Œta
+Pseudo-Sénèque : Octavie
+Bilingue latin-français',145,1);
+INSERT INTO "books" VALUES(3570,'Contre Léocrate - Fragments','1|1724',145,'Bilingue grec-français',145,1);
+INSERT INTO "books" VALUES(3571,'Épîtres','1|43',145,'Bilingue latin-français',145,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -7809,6 +7881,7 @@ INSERT INTO "boxes" VALUES(141,'Bestiaire',39,7,'B');
 INSERT INTO "boxes" VALUES(142,'London',39,7,'C');
 INSERT INTO "boxes" VALUES(143,'Valiant',39,7,'A');
 INSERT INTO "boxes" VALUES(144,'Jansenius',38,1,'A');
+INSERT INTO "boxes" VALUES(145,'Lycurgue',40,2,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -7947,6 +8020,7 @@ INSERT INTO "libraries" VALUES(36,'Jules Verne','Salle de jeux, sous l''escalier
 INSERT INTO "libraries" VALUES(37,'Bible du bureau','Une étagère au-dessus du bureau de Mme',1,1);
 INSERT INTO "libraries" VALUES(38,'Escalier vert gauche','En montant vers l''orgue',4,1);
 INSERT INTO "libraries" VALUES(39,'Espagnole','Salon, à droite de la vierge de Botticelli',7,3);
+INSERT INTO "libraries" VALUES(40,'Chêne','À côté de la fenêtre de la chambre d''amis',4,1);
 CREATE TABLE libraries_backup( id integer, name text, place text, lines integer, columns integer);
 INSERT INTO "libraries_backup" VALUES(7,'Auguste','Bureau
 Première bibliothèque en partant de la gauche',3,1);
