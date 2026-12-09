@@ -6654,6 +6654,8 @@ INSERT INTO "books" VALUES(3592,'Histoires','1|1446',145,'Bilingue latin-frança
 Deux tomes : I et II',146,2);
 INSERT INTO "books" VALUES(3593,'Histoire naturelle','1|1422',145,'Bilingue latin-français
 Livre XI uniquement',146,1);
+INSERT INTO "books" VALUES(3594,'Don Juan','1|1645',530,'Bilingue anglais-français
+Deux tomes : I et II',146,2);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
