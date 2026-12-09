@@ -1731,6 +1731,10 @@ INSERT INTO "authors" VALUES(1725,'Saint','Jérôme');
 INSERT INTO "authors" VALUES(1726,'Paul','Valéry');
 INSERT INTO "authors" VALUES(1727,'Réginald','Garrigou-Lagrange');
 INSERT INTO "authors" VALUES(1728,'Guy','Rachet');
+INSERT INTO "authors" VALUES(1729,'René','Girard');
+INSERT INTO "authors" VALUES(1730,'John Henry','Newman');
+INSERT INTO "authors" VALUES(1731,'Lysias','');
+INSERT INTO "authors" VALUES(1732,'Catulle','');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6599,6 +6603,57 @@ Pseudo-Sénèque : Octavie
 Bilingue latin-français',145,1);
 INSERT INTO "books" VALUES(3570,'Contre Léocrate - Fragments','1|1724',145,'Bilingue grec-français',145,1);
 INSERT INTO "books" VALUES(3571,'Épîtres','1|43',145,'Bilingue latin-français',145,1);
+INSERT INTO "books" VALUES(3572,'Je vois Satan tomber comme l''éclair','1|1729',56,'',146,1);
+INSERT INTO "books" VALUES(3573,'Courrier Sud','1|469',20,'nrf',146,1);
+INSERT INTO "books" VALUES(3574,'Concile œcuménique Vatican II','collective',645,'Constitutions, décrets, déclarations
+Reliure toile rouge',146,1);
+INSERT INTO "books" VALUES(3575,'Le Bouc émissaire','1|1729',56,'',146,1);
+INSERT INTO "books" VALUES(3576,'Chants et psaumes d''automne','1|198',90,'',146,1);
+INSERT INTO "books" VALUES(3577,'Callista','1|1730',646,'ou Tableau historique du IIIe siècle
+Traduit de l''anglais par l''abbé A. Goemaere
+Bruxelles, 1857
+Tampon de l''École de théologie Saint-Sauveur, Mouilleron-en-Pareds (Vendée)',146,1);
+INSERT INTO "books" VALUES(3578,'Œuvres de Platon','1|333',26,'Ion
+Lysis
+Protagoras
+Phèdre
+Le Banquet
+Classiques Garnier, Librairie Garnier Frères',146,1);
+INSERT INTO "books" VALUES(3579,'Tragédies','1|1072',145,'Hercule furieux
+Les Troyennes
+Les Phéniciennes
+Médée
+Phèdre
+Bilingue latin-français',146,1);
+INSERT INTO "books" VALUES(3580,'Lettres','1|1172',145,'Bilingue latin-français
+Deux tomes :
+III : livres VII à IX
+IV : livre X, Panégyrique de Trajan',146,2);
+INSERT INTO "books" VALUES(3581,'Histoire romaine','1|340',145,'Bilingue latin-français
+Deux tomes : livre IV et livre V',146,2);
+INSERT INTO "books" VALUES(3582,'Dialogues','1|1072',145,'Bilingue latin-français
+Deux tomes : II et IV',146,2);
+INSERT INTO "books" VALUES(3583,'Histoire romaine','1|340',26,'Tome VI uniquement
+Traduction d''Eugène Lasserre',146,1);
+INSERT INTO "books" VALUES(3584,'Les Acharniens - Les Cavaliers - Les Nuées','1|442',145,'Bilingue grec-français
+Tome 1 de l''oeuvre d''Aristophane',146,1);
+INSERT INTO "books" VALUES(3585,'Vies des douze Césars','1|914',145,'Bilingue latin-français
+Deux tomes : I et II',146,2);
+INSERT INTO "books" VALUES(3586,'Des bienfaits','1|1072',145,'Bilingue latin-français
+Deux tomes : I et II',146,2);
+INSERT INTO "books" VALUES(3587,'Questions naturelles','1|1072',145,'Bilingue latin-français
+Deux tomes : I et II',146,2);
+INSERT INTO "books" VALUES(3588,'Histoires','1|1203',145,'Bilingue grec-français
+Tome III uniquement',146,1);
+INSERT INTO "books" VALUES(3589,'Discours','1|1731',145,'Bilingue grec-français
+Tome I uniquement : discours I à XV',146,1);
+INSERT INTO "books" VALUES(3590,'Poésies','1|1732',145,'Bilingue latin-français',146,1);
+INSERT INTO "books" VALUES(3591,'Correspondance','1|1504',145,'Bilingue latin-français
+Tome II uniquement',146,1);
+INSERT INTO "books" VALUES(3592,'Histoires','1|1446',145,'Bilingue latin-français
+Deux tomes : I et II',146,2);
+INSERT INTO "books" VALUES(3593,'Histoire naturelle','1|1422',145,'Bilingue latin-français
+Livre XI uniquement',146,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -7731,6 +7786,8 @@ INSERT INTO "books_backup" VALUES(2792,'Oeuvres de Bossuet','1|286',562,'Incompl
 
 10 : Controverses, ouvrages sur le quiétisme
 11 : Controverses et correspondances',48,6);
+INSERT INTO "books_backup" VALUES(3580,'Lettres','1|1172',145,'Bilingue latin-français
+Tome III uniquement : livres VII à IX',146,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
@@ -7882,6 +7939,7 @@ INSERT INTO "boxes" VALUES(142,'London',39,7,'C');
 INSERT INTO "boxes" VALUES(143,'Valiant',39,7,'A');
 INSERT INTO "boxes" VALUES(144,'Jansenius',38,1,'A');
 INSERT INTO "boxes" VALUES(145,'Lycurgue',40,2,'A');
+INSERT INTO "boxes" VALUES(146,'Callista',40,3,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -8674,5 +8732,7 @@ INSERT INTO "publisher" VALUES(641,'M. A.');
 INSERT INTO "publisher" VALUES(642,'Hora Decima');
 INSERT INTO "publisher" VALUES(643,'André Bonne');
 INSERT INTO "publisher" VALUES(644,'Serstevens');
+INSERT INTO "publisher" VALUES(645,'Éditions du Centurion');
+INSERT INTO "publisher" VALUES(646,'H. Goemaere');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
