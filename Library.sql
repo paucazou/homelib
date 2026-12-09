@@ -1752,6 +1752,7 @@ INSERT INTO "authors" VALUES(1746,'Étienne','Gilson');
 INSERT INTO "authors" VALUES(1747,'Charles','Borromée (saint)');
 INSERT INTO "authors" VALUES(1748,'Guillermo','Díaz-Plaja');
 INSERT INTO "authors" VALUES(1749,'J.','Touzard');
+INSERT INTO "authors" VALUES(1750,'Maître Eckhart','');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6768,6 +6769,29 @@ INSERT INTO "books" VALUES(3629,'Histoire du Christ','1|362',658,'Traduction fra
 Paris, 1930
 Tampon d''école en partie effacé',148,1);
 INSERT INTO "books" VALUES(3630,'Conférences aux Filles de la Charité','1|1385',659,'Paris, 140 rue du Bac (Sœurs de Saint Vincent de Paul), 1952',148,1);
+INSERT INTO "books" VALUES(3631,'Pensées de J. Joubert','1|249',42,'Tome I uniquement
+Précédées de sa correspondance et d''une notice par Paul de Raynal
+Jugements littéraires de Sainte-Beuve, Silvestre de Sacy, Saint-Marc Girardin, Geruzez et Poitou
+Troisième édition, revue et augmentée
+Paris, Didier et Cie, 1862',148,1);
+INSERT INTO "books" VALUES(3632,'Tout pour Jésus','1|1192',471,'Ou voies faciles de l''amour divin
+Traduit de l''anglais par l''abbé F. de Bernhardt
+Dix-huitième édition
+Paris, 1869',148,1);
+INSERT INTO "books" VALUES(3633,'Le Créateur et la Créature','1|1192',471,'Tome I uniquement
+Ou les merveilles de l''amour divin
+Traduit de l''anglais par l''abbé de Valette
+Paris, 1858',148,1);
+INSERT INTO "books" VALUES(3634,'Le Héraut de l''amour divin','1|1349',78,'Révélations de sainte Gertrude
+Deux tomes : I et II
+Traduites sur l''édition latine des bénédictins de Solesmes
+Nouvelle édition, revue et corrigée
+Paris et Poitiers, 1906',148,2);
+INSERT INTO "books" VALUES(3635,'La Nouvelle Aurore','1|1030',25,'Roman des temps futurs
+Traduit de l''anglais par Teodor de Wyzewa
+Tampon « Bibliothèque Sainte-Marie, Chavagnes-en-Paillers (Vendée) »',148,1);
+INSERT INTO "books" VALUES(3636,'Traités et sermons','1|1750',186,'Traduits de l''allemand par F. A. et J. M., introduction de M. de Gandillac
+Collection « Philosophie de l''esprit »',148,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
