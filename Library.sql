@@ -5733,11 +5733,11 @@ INSERT INTO "books" VALUES(2903,'Le Code de droit canonique','1|1488',353,'Comme
 Trois volumes',127,3);
 INSERT INTO "books" VALUES(2904,'Les Eygletière - tome 2','1|211',59,'Le tome 1 se trouve dans une autre bibliothèque',127,1);
 INSERT INTO "books" VALUES(2905,'Les douze degrés de l''humilité','1|860',392,'Imprimé par nos soins',127,1);
-INSERT INTO "books" VALUES(2906,'Ravage','1|817',183,'',139,1);
+INSERT INTO "books" VALUES(2906,'Ravage','1|817',183,'',150,1);
 INSERT INTO "books" VALUES(2907,'Le Paradis à l''ombre des épées','1|883',56,'Première olympique',139,1);
 INSERT INTO "books" VALUES(2908,'Le Procès de Robert Brasillach','1|1489',24,'',139,1);
-INSERT INTO "books" VALUES(2909,'La mort du petit cheval','1|913',18,'',139,1);
-INSERT INTO "books" VALUES(2910,'Robinson Crusoé','2|801|1490',18,'Traduction de Borel révisée',139,1);
+INSERT INTO "books" VALUES(2909,'La mort du petit cheval','1|913',18,'',150,1);
+INSERT INTO "books" VALUES(2910,'Robinson Crusoé','2|801|1490',18,'Traduction de Borel révisée',150,1);
 INSERT INTO "books" VALUES(2911,'Guignol''s band','1|468',18,'',139,1);
 INSERT INTO "books" VALUES(2912,'Le chaos et la nuit','1|883',18,'',139,1);
 INSERT INTO "books" VALUES(2913,'Aux feux tournants des phares','1|932',4,'',127,1);
@@ -5771,24 +5771,24 @@ INSERT INTO "books" VALUES(2938,'L''Éducation','collective',99,'Les Enseignemen
 INSERT INTO "books" VALUES(2939,'Les Instituts de vie parfaite','collective',99,'Les Enseignements pontificaux, collection par des moines de Solesmes',139,1);
 INSERT INTO "books" VALUES(2940,'Le Corps humain','collective',99,'Les Enseignements pontificaux, collection par des moines de Solesmes',139,1);
 INSERT INTO "books" VALUES(2941,'Les Chemins de la mer','1|789',18,'',139,1);
-INSERT INTO "books" VALUES(2942,'Préséances','1|789',18,'Suivi de Galigaï',139,1);
+INSERT INTO "books" VALUES(2942,'Préséances','1|789',18,'Suivi de Galigaï',150,1);
 INSERT INTO "books" VALUES(2943,'La Pharisienne','1|789',18,'',139,1);
 INSERT INTO "books" VALUES(2944,'Thérèse Desqueyroux','1|789',18,'',139,1);
 INSERT INTO "books" VALUES(2945,'Le Romancier et ses personnages','1|789',18,'Suivi de L''Éducation des filles',139,1);
 INSERT INTO "books" VALUES(2946,'Port-Tarascon','1|639',436,'Dernières aventures de l''illustre Tartarin',139,1);
 INSERT INTO "books" VALUES(2947,'Les Nuits de Paris','1|1494',20,'Extraits',139,1);
-INSERT INTO "books" VALUES(2948,'Le dernier des Mohicans','1|921',588,'',139,1);
+INSERT INTO "books" VALUES(2948,'Le dernier des Mohicans','1|921',588,'',150,1);
 INSERT INTO "books" VALUES(2949,'François le Champi','1|611',18,'',139,1);
-INSERT INTO "books" VALUES(2950,'La petite Fadette','1|611',18,'',139,1);
-INSERT INTO "books" VALUES(2951,'La Coupe d''or','1|1495',18,'',139,1);
-INSERT INTO "books" VALUES(2952,'Dedalus','1|1496',18,'Portrait de l''artiste jeune par lui-même',139,1);
-INSERT INTO "books" VALUES(2953,'Feuillets d''Automne','1|73',18,'',139,1);
-INSERT INTO "books" VALUES(2954,'L''Éternel mari','1|757',18,'',139,1);
-INSERT INTO "books" VALUES(2955,'Hortense ou l''eau vive','2|383|1497',18,'',139,1);
+INSERT INTO "books" VALUES(2950,'La petite Fadette','1|611',18,'',150,1);
+INSERT INTO "books" VALUES(2951,'La Coupe d''or','1|1495',18,'',150,1);
+INSERT INTO "books" VALUES(2952,'Dedalus','1|1496',18,'Portrait de l''artiste jeune par lui-même',150,1);
+INSERT INTO "books" VALUES(2953,'Feuillets d''Automne','1|73',18,'',150,1);
+INSERT INTO "books" VALUES(2954,'L''Éternel mari','1|757',18,'',150,1);
+INSERT INTO "books" VALUES(2955,'Hortense ou l''eau vive','2|383|1497',18,'',150,1);
 INSERT INTO "books" VALUES(2956,'Poésies complètes','1|637',18,'',139,1);
 INSERT INTO "books" VALUES(2957,'La Religieuse','1|360',18,'',139,1);
-INSERT INTO "books" VALUES(2958,'Le rêve de d''Alembert','1|360',18,'et autres écrits philosophiques',139,1);
-INSERT INTO "books" VALUES(2959,'Les Bijoux indiscrets','1|360',18,'',139,1);
+INSERT INTO "books" VALUES(2958,'Le rêve de d''Alembert','1|360',18,'et autres écrits philosophiques',150,1);
+INSERT INTO "books" VALUES(2959,'Les Bijoux indiscrets','1|360',18,'',150,1);
 INSERT INTO "books" VALUES(2960,'Contes','1|360',18,'Mystification
 Les deux amis de Bourbonne
 Entretien d''un père avec ses enfants
@@ -5799,7 +5799,7 @@ Supplément au Voyage de Bougainville',139,1);
 INSERT INTO "books" VALUES(2961,'Le fils du forçat','1|97',589,'Une tragédie marseillaise',139,1);
 INSERT INTO "books" VALUES(2962,'Le Trône de fer (3 à 12)','1|263',51,'9 tomes
 (manque le 6)',131,9);
-INSERT INTO "books" VALUES(2963,'Sagesse et progrès','1|1498',232,'Nature et fondements des idéologies contemporaines',139,1);
+INSERT INTO "books" VALUES(2963,'Sagesse et progrès','1|1498',232,'Nature et fondements des idéologies contemporaines',150,1);
 INSERT INTO "books" VALUES(2964,'Mon carnet d''oraison','collective',13,'1 - Hiver
 Méditations sur la Bible pour chaque jour de l''année à l''école de saint François de Sales',127,1);
 INSERT INTO "books" VALUES(2965,'Les Théorèmes sur le sacré mystère de Nostre rédemption','1|1499',590,'Deux volumes',139,2);
@@ -6118,10 +6118,10 @@ INSERT INTO "books" VALUES(3210,'Fantômette au carnaval','1|1042',4,'',127,1);
 INSERT INTO "books" VALUES(3211,'Fantômette à la mer de sable','1|1042',4,'',127,1);
 INSERT INTO "books" VALUES(3212,'Le costume et les armes des soldats de tous les temps','2|1608|1607',188,'Tome 1 : des pharaons à Louis XV',128,1);
 INSERT INTO "books" VALUES(3213,'L''uniforme et les armes des soldats de la guerre 1939 - 1945','2|1607|1608',188,'Tome 1',128,1);
-INSERT INTO "books" VALUES(3214,'La Légion saute sur Kolwezi','1|1609',308,'Opération Léopard',139,1);
-INSERT INTO "books" VALUES(3215,'Le livre des armes','1|1610',220,'Pistolets et revolvers',139,1);
+INSERT INTO "books" VALUES(3214,'La Légion saute sur Kolwezi','1|1609',308,'Opération Léopard',150,1);
+INSERT INTO "books" VALUES(3215,'Le livre des armes','1|1610',220,'Pistolets et revolvers',150,1);
 INSERT INTO "books" VALUES(3216,'Le Divan des politiques','1|1611',22,'',139,1);
-INSERT INTO "books" VALUES(3217,'La ligne de démarcation','1|1612',25,'Quelques histoires vraies de courage tranquille',139,1);
+INSERT INTO "books" VALUES(3217,'La ligne de démarcation','1|1612',25,'Quelques histoires vraies de courage tranquille',150,1);
 INSERT INTO "books" VALUES(3218,'Histoire du nouveau parti socialiste','1|1613',617,'',139,1);
 INSERT INTO "books" VALUES(3219,'Fantômette fait tout sauter','1|1042',4,'',139,1);
 INSERT INTO "books" VALUES(3220,'Fantômette et le palais sous la mer','1|1042',4,'',127,1);
@@ -6129,9 +6129,9 @@ INSERT INTO "books" VALUES(3221,'Donald le téméraire','1|796',4,'',127,1);
 INSERT INTO "books" VALUES(3222,'S.O.S. Patrouille montée','1|1614',4,'',127,1);
 INSERT INTO "books" VALUES(3223,'La Fortune de Gaspard','1|394',4,'',127,1);
 INSERT INTO "books" VALUES(3224,'Rémi Passe-partout','1|1615',4,'',127,1);
-INSERT INTO "books" VALUES(3225,'À l''ouest, rien de nouveau','1|1616',18,'',139,1);
+INSERT INTO "books" VALUES(3225,'À l''ouest, rien de nouveau','1|1616',18,'',150,1);
 INSERT INTO "books" VALUES(3226,'Nobles dames, nobles amours','1|1617',308,'
-',139,1);
+',150,1);
 INSERT INTO "books" VALUES(3227,'Alice écuyère','1|931',4,'',127,1);
 INSERT INTO "books" VALUES(3228,'Les Intrépides et le film interrompu','1|1618',256,'',127,1);
 INSERT INTO "books" VALUES(3229,'Le Tapis magique','2|366|1619',256,'Et autres histoires',128,1);
@@ -6174,11 +6174,11 @@ INSERT INTO "books" VALUES(3262,'La Généalogie de la morale','1|1628',18,'',13
 INSERT INTO "books" VALUES(3263,'Tamango','1|462',4,'',139,1);
 INSERT INTO "books" VALUES(3264,'Brèves de copies de Bac 2','anonymous',621,'',44,1);
 INSERT INTO "books" VALUES(3265,'Robinson Crusoé','1|801',259,'',127,1);
-INSERT INTO "books" VALUES(3266,'Eragon','1|1629',263,'Premier volume',139,1);
+INSERT INTO "books" VALUES(3266,'Eragon','1|1629',263,'Premier volume',150,1);
 INSERT INTO "books" VALUES(3267,'Les Cinq au cap des tempêtes','1|799',4,'D''après E. Blyton',127,1);
 INSERT INTO "books" VALUES(3268,'George Dandin','1|353',373,'',139,1);
-INSERT INTO "books" VALUES(3269,'Le Roman comique','1|1630',24,'',139,1);
-INSERT INTO "books" VALUES(3270,'Les belles images','1|721',20,'',139,1);
+INSERT INTO "books" VALUES(3269,'Le Roman comique','1|1630',24,'',150,1);
+INSERT INTO "books" VALUES(3270,'Les belles images','1|721',20,'',150,1);
 INSERT INTO "books" VALUES(3271,'Les Fausses confidences','1|100',6,'',139,1);
 INSERT INTO "books" VALUES(3272,'La morte amoureuse - La cafetière','1|30',24,'',139,1);
 INSERT INTO "books" VALUES(3273,'La Famille Tant-Mieux à la campagne','1|320',4,'',127,1);
@@ -6405,7 +6405,7 @@ De 1939 à 1961',143,10);
 INSERT INTO "books" VALUES(3402,'Sa Majesté des Mouches','1|828',2,'Edition scolaire
 ',139,1);
 INSERT INTO "books" VALUES(3403,'L''art d''utiliser ses fautes','1|1656',336,'d''après saint François de Sales',141,1);
-INSERT INTO "books" VALUES(3404,'Les Quatre filles du Docteur March','1|1657',373,'',139,1);
+INSERT INTO "books" VALUES(3404,'Les Quatre filles du Docteur March','1|1657',373,'',150,1);
 INSERT INTO "books" VALUES(3405,'Mémoires d''un rat','1|1658',71,'',140,1);
 INSERT INTO "books" VALUES(3406,'Le Misanthrope','1|353',61,'Scolaire',140,1);
 INSERT INTO "books" VALUES(3407,'Adieu','1|95',18,'',140,1);
@@ -6424,10 +6424,10 @@ INSERT INTO "books" VALUES(3419,'Le Silence des Agneaux','1|1662',281,'',140,1);
 INSERT INTO "books" VALUES(3420,'Vivre en Autosuffisance','1|1663',61,'Vivre de peu mais vivre mieux',58,1);
 INSERT INTO "books" VALUES(3421,'Mon premier potager bio','1|1664',633,'',58,1);
 INSERT INTO "books" VALUES(3422,'Byzance','1|1665',59,'',139,1);
-INSERT INTO "books" VALUES(3423,'Minuit','1|241',18,'',139,1);
-INSERT INTO "books" VALUES(3424,'L''éducation sexuelle à l''école','2|1666|1667',196,'Les nouvelles orientations de l''éducation nationale en question',139,1);
+INSERT INTO "books" VALUES(3423,'Minuit','1|241',18,'',150,1);
+INSERT INTO "books" VALUES(3424,'L''éducation sexuelle à l''école','2|1666|1667',196,'Les nouvelles orientations de l''éducation nationale en question',150,1);
 INSERT INTO "books" VALUES(3425,'Marie Mère de l''Église','2|1668|1669',634,'"Et moi j''ai vu et je rends témoignage"
-Un argumentaire raisonné pour un nouveau regard sur l''histoire de l''Église et des évangiles',139,1);
+Un argumentaire raisonné pour un nouveau regard sur l''histoire de l''Église et des évangiles',150,1);
 INSERT INTO "books" VALUES(3426,'The ultimate Hitchhiker''s guide to the Galaxy','1|1670',635,'With previously unseen archive material
 42nd Anniversay Edition',139,1);
 INSERT INTO "books" VALUES(3427,'La Peur géante','1|1032',447,'',139,1);
@@ -6485,7 +6485,7 @@ INSERT INTO "books" VALUES(3463,'Papa, s''il te plaît, c''est beau, l''amour ?'
 INSERT INTO "books" VALUES(3464,'Dis, en vrai, c''est quoi l''amour ?','1|1678',302,'Corps Amour Vie Sexualité',130,1);
 INSERT INTO "books" VALUES(3465,'Initiation à la logique','1|1679',392,'',139,1);
 INSERT INTO "books" VALUES(3466,'Hebrew and English Lexicon for the Old Testament','1|1680',392,'Deux volumes, dont le deuxième comprend l''araméen de l''AT',47,2);
-INSERT INTO "books" VALUES(3467,'L''épée de feu','1|526',18,'Roman',139,1);
+INSERT INTO "books" VALUES(3467,'L''épée de feu','1|526',18,'Roman',150,1);
 INSERT INTO "books" VALUES(3468,'Les Clients du bon chien jaune','1|1638',20,'Texte probablement tronqué ou adapté.',127,1);
 INSERT INTO "books" VALUES(3469,'Les Six compagnons au Gouffre Marzal','1|802',4,'',127,1);
 INSERT INTO "books" VALUES(3470,'Les Six compagnons et le carré magique','1|802',4,'',127,1);
@@ -6526,7 +6526,7 @@ INSERT INTO "books" VALUES(3504,'Rose et ses sept cousins','1|1657',4,'',128,1);
 INSERT INTO "books" VALUES(3505,'Cendrillon','1|796',4,'',128,1);
 INSERT INTO "books" VALUES(3506,'Un exploit du clan des sept','1|320',4,'',128,1);
 INSERT INTO "books" VALUES(3507,'Oeuvres complètes de Victor Hugo','1|10',329,'38 volumes',46,38);
-INSERT INTO "books" VALUES(3508,'Marie-Jeanne la Vendéenne','1|1690',640,'',139,1);
+INSERT INTO "books" VALUES(3508,'Marie-Jeanne la Vendéenne','1|1690',640,'',150,1);
 INSERT INTO "books" VALUES(3509,'Eaux troubles à Bangkok','2|1691|1692',4,'',128,1);
 INSERT INTO "books" VALUES(3510,'Alice et la soucoupe Volante','1|931',4,'1980',128,1);
 INSERT INTO "books" VALUES(3511,'La Reine des neiges','1|744',20,'',128,1);
@@ -6554,7 +6554,7 @@ INSERT INTO "books" VALUES(3531,'Dictionnaire biographique des auteurs de tous l
 INSERT INTO "books" VALUES(3532,'Histoire de la littérature anglaise','collective',4,'Tome 1 : 650-1660
 Tome 2 : 1660-1964',140,2);
 INSERT INTO "books" VALUES(3533,'Œuvres complètes de Bossuet','1|286',552,'1870',46,12);
-INSERT INTO "books" VALUES(3534,'Œuvres complètes de Pouchkine','1|1008',643,'Tome 3 seulement : autobiographie, critique, correspondance.',139,1);
+INSERT INTO "books" VALUES(3534,'Œuvres complètes de Pouchkine','1|1008',643,'Tome 3 seulement : autobiographie, critique, correspondance.',150,1);
 INSERT INTO "books" VALUES(3535,'Œuvres de Pierre de Bérulle','1|1707',246,'1995 - Huit volumes, il manque le 6',139,7);
 INSERT INTO "books" VALUES(3536,'Les plus belles lettres de Henri IV','1|1708',301,'',139,1);
 INSERT INTO "books" VALUES(3537,'Le Calendrier','1|1710',11,'Que sais-je ?',139,1);
@@ -8016,6 +8016,37 @@ Tome III uniquement : livres VII à IX',146,1);
 INSERT INTO "books_backup" VALUES(3623,'Les Perfections divines','1|1727',195,'Extrait de l''ouvrage « Dieu, son existence et sa nature »
 1936
 Éditeur non nommé : emblème « Beau Chesne Croit » de Beauchesne',148,1);
+INSERT INTO "books_backup" VALUES(3215,'Le livre des armes','1|1610',220,'Pistolets et revolvers',139,1);
+INSERT INTO "books_backup" VALUES(2963,'Sagesse et progrès','1|1498',232,'Nature et fondements des idéologies contemporaines',139,1);
+INSERT INTO "books_backup" VALUES(3534,'Œuvres complètes de Pouchkine','1|1008',643,'Tome 3 seulement : autobiographie, critique, correspondance.',139,1);
+INSERT INTO "books_backup" VALUES(3425,'Marie Mère de l''Église','2|1668|1669',634,'"Et moi j''ai vu et je rends témoignage"
+Un argumentaire raisonné pour un nouveau regard sur l''histoire de l''Église et des évangiles',139,1);
+INSERT INTO "books_backup" VALUES(3404,'Les Quatre filles du Docteur March','1|1657',373,'',139,1);
+INSERT INTO "books_backup" VALUES(3508,'Marie-Jeanne la Vendéenne','1|1690',640,'',139,1);
+INSERT INTO "books_backup" VALUES(3424,'L''éducation sexuelle à l''école','2|1666|1667',196,'Les nouvelles orientations de l''éducation nationale en question',139,1);
+INSERT INTO "books_backup" VALUES(3214,'La Légion saute sur Kolwezi','1|1609',308,'Opération Léopard',139,1);
+INSERT INTO "books_backup" VALUES(3217,'La ligne de démarcation','1|1612',25,'Quelques histoires vraies de courage tranquille',139,1);
+INSERT INTO "books_backup" VALUES(3225,'À l''ouest, rien de nouveau','1|1616',18,'',139,1);
+INSERT INTO "books_backup" VALUES(3226,'Nobles dames, nobles amours','1|1617',308,'
+',139,1);
+INSERT INTO "books_backup" VALUES(3266,'Eragon','1|1629',263,'Premier volume',139,1);
+INSERT INTO "books_backup" VALUES(3269,'Le Roman comique','1|1630',24,'',139,1);
+INSERT INTO "books_backup" VALUES(3270,'Les belles images','1|721',20,'',139,1);
+INSERT INTO "books_backup" VALUES(3467,'L''épée de feu','1|526',18,'Roman',139,1);
+INSERT INTO "books_backup" VALUES(2909,'La mort du petit cheval','1|913',18,'',139,1);
+INSERT INTO "books_backup" VALUES(2910,'Robinson Crusoé','2|801|1490',18,'Traduction de Borel révisée',139,1);
+INSERT INTO "books_backup" VALUES(2948,'Le dernier des Mohicans','1|921',588,'',139,1);
+INSERT INTO "books_backup" VALUES(2951,'La Coupe d''or','1|1495',18,'',139,1);
+INSERT INTO "books_backup" VALUES(2959,'Les Bijoux indiscrets','1|360',18,'',139,1);
+INSERT INTO "books_backup" VALUES(2906,'Ravage','1|817',183,'',139,1);
+INSERT INTO "books_backup" VALUES(2955,'Hortense ou l''eau vive','2|383|1497',18,'',139,1);
+INSERT INTO "books_backup" VALUES(3423,'Minuit','1|241',18,'',139,1);
+INSERT INTO "books_backup" VALUES(2950,'La petite Fadette','1|611',18,'',139,1);
+INSERT INTO "books_backup" VALUES(2952,'Dedalus','1|1496',18,'Portrait de l''artiste jeune par lui-même',139,1);
+INSERT INTO "books_backup" VALUES(2954,'L''Éternel mari','1|757',18,'',139,1);
+INSERT INTO "books_backup" VALUES(2942,'Préséances','1|789',18,'Suivi de Galigaï',139,1);
+INSERT INTO "books_backup" VALUES(2958,'Le rêve de d''Alembert','1|360',18,'et autres écrits philosophiques',139,1);
+INSERT INTO "books_backup" VALUES(2953,'Feuillets d''Automne','1|73',18,'',139,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
