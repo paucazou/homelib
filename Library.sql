@@ -1782,6 +1782,14 @@ INSERT INTO "authors" VALUES(1776,'Consuelo','Varela');
 INSERT INTO "authors" VALUES(1777,'Guy','Pillard');
 INSERT INTO "authors" VALUES(1778,'Udo','Gümpel');
 INSERT INTO "authors" VALUES(1779,'Emmanuel-Yves','Monin');
+INSERT INTO "authors" VALUES(1780,'','Sully Prudhomme');
+INSERT INTO "authors" VALUES(1781,'Bjørnstjerne','Bjørnson');
+INSERT INTO "authors" VALUES(1782,'José','Echegaray');
+INSERT INTO "authors" VALUES(1783,'Henryk','Sienkiewicz');
+INSERT INTO "authors" VALUES(1784,'Giosuè','Carducci');
+INSERT INTO "authors" VALUES(1785,'Rudolf','Eucken');
+INSERT INTO "authors" VALUES(1786,'Selma','Lagerlöf');
+INSERT INTO "authors" VALUES(1787,'Paul','Heyse');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -7013,6 +7021,39 @@ Paris, 1989',152,1);
 INSERT INTO "books" VALUES(3692,'Hiéroglyphes français et langue des oiseaux','1|1779',671,'Illustré avec le concours des enlumineurs du Moyen Âge, et mis en livre par ses amis du Point-d''Eau
 ISBN 2-905070-00-5
 Paris, 1982 (probablement la première édition)',152,1);
+INSERT INTO "books" VALUES(3693,'Journal intime','1|1780',672,'Collection « Prix Nobel de littérature », lauréat 1901
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3694,'Histoire de Rome','1|1258',672,'Collection « Prix Nobel de littérature », lauréat 1902
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3695,'Au-delà des forces','1|1781',672,'Collection « Prix Nobel de littérature », lauréat 1903
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3696,'Mireille','1|1298',672,'Collection « Prix Nobel de littérature », lauréat 1904
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3697,'L''Affront lavé ; La Mort sur les lèvres','1|1782',672,'Collection « Prix Nobel de littérature », lauréat 1904
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3698,'Quo vadis','1|1783',672,'Collection « Prix Nobel de littérature », lauréat 1905
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3699,'Œuvres poétiques','1|1784',672,'Collection « Prix Nobel de littérature », lauréat 1906
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3700,'La Lumière qui s''éteint','1|395',672,'Collection « Prix Nobel de littérature », lauréat 1907
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3701,'Le Sens et la valeur de la vie','1|1785',672,'Collection « Prix Nobel de littérature », lauréat 1908
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3702,'Le Merveilleux Voyage de Nils Holgersson','1|1786',672,'Collection « Prix Nobel de littérature », lauréat 1909
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3703,'L''Arrabbiata ; Le Garde-vignes ; Résurrection','1|1787',672,'Collection « Prix Nobel de littérature », lauréat 1910
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8393,6 +8434,7 @@ INSERT INTO "boxes" VALUES(150,'Pharaons',42,2,'A');
 INSERT INTO "boxes" VALUES(151,'The Ultimate Hitchhiker''s Guide to the Galaxy',42,3,'A');
 INSERT INTO "boxes" VALUES(152,'Ecclesia',42,1,'A');
 INSERT INTO "boxes" VALUES(153,'Dostoïevski',41,2,'A');
+INSERT INTO "boxes" VALUES(154,'Nils Holgersson',41,3,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -9214,5 +9256,6 @@ INSERT INTO "publisher" VALUES(668,'Mignard');
 INSERT INTO "publisher" VALUES(669,'J. Ferenczi et fils');
 INSERT INTO "publisher" VALUES(670,'Brissaud');
 INSERT INTO "publisher" VALUES(671,'Le Point d''eau');
+INSERT INTO "publisher" VALUES(672,'Éditions Rombaldi');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
