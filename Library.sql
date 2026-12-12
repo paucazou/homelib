@@ -1763,6 +1763,9 @@ INSERT INTO "authors" VALUES(1757,'René','Benjamin');
 INSERT INTO "authors" VALUES(1758,'Jean (Saint)','d''Avila');
 INSERT INTO "authors" VALUES(1759,'Étienne','Drioton');
 INSERT INTO "authors" VALUES(1760,'Jean','Delumeau');
+INSERT INTO "authors" VALUES(1761,'Alfred','Vacant');
+INSERT INTO "authors" VALUES(1762,'Eugène','Mangenot');
+INSERT INTO "authors" VALUES(1763,'Émile','Amann');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6882,6 +6885,44 @@ INSERT INTO "books" VALUES(3662,'La Civilisation de la Renaissance','1|1760',23,
 INSERT INTO "books" VALUES(3663,'Le Mariage de Figaro','1|833',61,'Deux tomes : I et II
 Classiques Larousse
 Édition scolaire',151,2);
+INSERT INTO "books" VALUES(3664,'Dictionnaire de théologie catholique','3|1761|1762|1763',398,'Contenant l''exposé des doctrines de la théologie catholique, leurs preuves et leur histoire
+Sous la direction d''Alfred Vacant, Eugène Mangenot, puis Émile Amann
+Paris, 1899-1950
+Complet : quinze tomes en trente volumes (chaque tome en deux parties), plus trois fascicules des Tables générales
+Tome 1, 1re partie : Aaron – Apollinaire
+Tome 1, 2e partie : Apollinaire – Azzoni
+Tome 2, 1re partie : Baader – Cajetan
+Tome 2, 2e partie : Cajetan – Cisterciens
+Tome 3, 1re partie : Clarke – Constantinople
+Tome 3, 2e partie : Constantinople – Czepanski
+Tome 4, 1re partie : Dabillon – Dieu
+Tome 4, 2e partie : Dieu – Emser
+Tome 5, 1re partie : Enchantement – Eucharistie
+Tome 5, 2e partie : Eucharistie – Fiume
+Tome 6, 1re partie : Flacius Illyricus – Géorgie
+Tome 6, 2e partie : Géorgie – Hizler
+Tome 7, 1re partie : Hobbes – Immunités
+Tome 7, 2e partie : Impanation – Irvingiens
+Tome 8, 1re partie : Isaac – Jeûne
+Tome 8, 2e partie : Joachim de Flore – Latrie
+Tome 9, 1re partie : Laubrussel – Lyre
+Tome 9, 2e partie : Mabillon – Marletta
+Tome 10, 1re partie : Maronite – Messe
+Tome 10, 2e partie : Messe – Mystique
+Tome 11, 1re partie : Naasséniens – Ordalies
+Tome 11, 2e partie : Ordéric Vital – Paul (saint)
+Tome 12, 1re partie : Paul Ier – Philopald
+Tome 12, 2e partie : Philosophie – Prédestination
+Tome 13, 1re partie : Préexistence – Puy (Archange du)
+Tome 13, 2e partie : Quadratus – Rosmini
+Tome 14, 1re partie : Rosny – Schneider
+Tome 14, 2e partie : Scholarios – Szczaniecki
+Tome 15, 1re partie : Tabaraud – Trincarella
+Tome 15, 2e partie : Trinité – Zwinglianisme
+Tables générales (Bernard Loth et Albert Michel), trois fascicules seulement :
+Fascicule 9 : Hefner – Innocent XII
+Fascicule 11 : Jésuites – Juvernay (1963)
+Fascicule 12 : Kabale – Magie (1965)',139,33);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
