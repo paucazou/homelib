@@ -1777,6 +1777,9 @@ INSERT INTO "authors" VALUES(1771,'Adhémar','d''Alès');
 INSERT INTO "authors" VALUES(1772,'Irénée (Saint)','de Lyon');
 INSERT INTO "authors" VALUES(1773,'Patrice','de La Tour du Pin');
 INSERT INTO "authors" VALUES(1774,'François-Pascal','Dutripon');
+INSERT INTO "authors" VALUES(1775,'Guy','Martinière');
+INSERT INTO "authors" VALUES(1776,'Consuelo','Varela');
+INSERT INTO "authors" VALUES(1777,'Guy','Pillard');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6998,6 +7001,9 @@ Ad recognitionem jussu Sixti V Pontif. Max. Bibliis adhibitam
 Cura et studio F. P. Dutripon
 Editio quinta
 Barri-Ducis (Bar-le-Duc), Ludovicus Guérin, 1874',144,1);
+INSERT INTO "books" VALUES(3689,'L''État du monde en 1492','2|1775|1776',67,'Sous la direction de Guy Martinière et Consuelo Varela
+Avec la Sociedad Estatal para la Ejecución de Programas del Quinto Centenario',152,1);
+INSERT INTO "books" VALUES(3690,'Mythologie des Deux-Sèvres','1|1777',670,'Brissaud, librairie « Le Bouquiniste », Poitiers',152,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -9197,5 +9203,6 @@ INSERT INTO "publisher" VALUES(666,'Chatto and Windus');
 INSERT INTO "publisher" VALUES(667,'Editorial Balmes');
 INSERT INTO "publisher" VALUES(668,'Mignard');
 INSERT INTO "publisher" VALUES(669,'J. Ferenczi et fils');
+INSERT INTO "publisher" VALUES(670,'Brissaud');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
