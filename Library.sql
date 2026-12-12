@@ -1758,6 +1758,9 @@ INSERT INTO "authors" VALUES(1752,'Jonathan','Swift');
 INSERT INTO "authors" VALUES(1753,'Francis','Jammes');
 INSERT INTO "authors" VALUES(1754,'Julien','Gracq');
 INSERT INTO "authors" VALUES(1755,'Luis (Fray)','de León');
+INSERT INTO "authors" VALUES(1756,'Ferdinand','Prat');
+INSERT INTO "authors" VALUES(1757,'René','Benjamin');
+INSERT INTO "authors" VALUES(1758,'Jean (Saint)','d''Avila');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6837,6 +6840,41 @@ INSERT INTO "books" VALUES(3648,'Œuvres mystiques','1|1214',353,'Traduction nou
 INSERT INTO "books" VALUES(3649,'Poèmes','1|1755',22,'Bilingue espagnol-français
 Texte espagnol présenté et traduit par Pierre Darmangeat
 Collection « Le Don des langues »',149,1);
+INSERT INTO "books" VALUES(3650,'A Writer''s Diary','1|380',660,'En anglais
+Being extracts from the diary of Virginia Woolf, edited by Leonard Woolf
+Londres, 1954
+Tampon « Bibliothèque Sainte-Marie, Chavagnes-en-Paillers (Vendée) »',149,1);
+INSERT INTO "books" VALUES(3651,'Œuvres complètes de Maurice de Guérin','1|289',145,'Tome I uniquement : Poèmes, Poésies, Le Cahier vert, Méditation sur la mort de Marie
+Texte établi et présenté par Bernard d''Harcourt
+Collection « Les Textes français » (Association Guillaume Budé)
+Paris, 1947',149,1);
+INSERT INTO "books" VALUES(3652,'Lettres','1|780',246,'Une course de géant
+Édition intégrale',149,1);
+INSERT INTO "books" VALUES(3653,'Madame André','1|288',661,'Œuvres de Jean Richepin
+Paris, 1887',149,1);
+INSERT INTO "books" VALUES(3654,'Jésus Christ','1|1756',195,'Sa vie, sa doctrine, son œuvre
+Deux tomes : I et II',149,2);
+INSERT INTO "books" VALUES(3655,'A Tale of a Tub, The Battle of the Books and Other Satires','1|1752',662,'En anglais
+Everyman''s Library n° 347',149,1);
+INSERT INTO "books" VALUES(3656,'De los nombres de Cristo','1|1755',663,'En espagnol
+Tome III uniquement
+Édition et notes de Federico de Onís
+Collection « Clásicos castellanos »
+Madrid',149,1);
+INSERT INTO "books" VALUES(3657,'Don Quijote de la Mancha','1|370',663,'En espagnol
+Deux tomes : I et II
+Édition et notes de Francisco Rodríguez Marín, de la Real Academia Española
+Collection « Clásicos castellanos »
+Madrid',149,2);
+INSERT INTO "books" VALUES(3658,'Exercices spirituels de S. Ignace','1|1230',664,'Traduits en français par M. l''abbé Clément, abbé de Marcheroux, prédicateur du roi
+Toulouse, chez Augustin Manavit, imprimeur du Roi, 1814
+Ex-libris manuscrit',149,1);
+INSERT INTO "books" VALUES(3659,'Aliborons et démagogues','1|1757',47,'33e édition
+Arthème Fayard & Cie, Paris',149,1);
+INSERT INTO "books" VALUES(3660,'Epistolario espiritual','1|1758',663,'En espagnol
+Édition et notes de Don Vicente García de Diego
+Collection « Clásicos castellanos »
+Madrid',149,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8937,5 +8975,10 @@ INSERT INTO "publisher" VALUES(656,'Gabalda');
 INSERT INTO "publisher" VALUES(657,'Frederick Warne');
 INSERT INTO "publisher" VALUES(658,'Payot');
 INSERT INTO "publisher" VALUES(659,'Filles de la Charité');
+INSERT INTO "publisher" VALUES(660,'Hogarth Press');
+INSERT INTO "publisher" VALUES(661,'Maurice Dreyfous');
+INSERT INTO "publisher" VALUES(662,'J. M. Dent');
+INSERT INTO "publisher" VALUES(663,'Espasa-Calpe');
+INSERT INTO "publisher" VALUES(664,'Augustin Manavit');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
