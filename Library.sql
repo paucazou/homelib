@@ -1767,6 +1767,12 @@ INSERT INTO "authors" VALUES(1761,'Alfred','Vacant');
 INSERT INTO "authors" VALUES(1762,'Eugène','Mangenot');
 INSERT INTO "authors" VALUES(1763,'Émile','Amann');
 INSERT INTO "authors" VALUES(1764,'Gioacchino','Pecci (Léon XIII)');
+INSERT INTO "authors" VALUES(1765,'René','Aigrain (Abbé)');
+INSERT INTO "authors" VALUES(1766,'Eudaldo','Serra');
+INSERT INTO "authors" VALUES(1767,'Adolphe','Tanquerey');
+INSERT INTO "authors" VALUES(1768,'Georges','Favre');
+INSERT INTO "authors" VALUES(1769,'Giacomo','della Chiesa (Benoît XV)');
+INSERT INTO "authors" VALUES(1770,'Giuseppe','Sarto (Pie X)');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6926,6 +6932,33 @@ Fascicule 11 : Jésuites – Juvernay (1963)
 Fascicule 12 : Kabale – Magie (1965)',139,33);
 INSERT INTO "books" VALUES(3665,'Lettres apostoliques, encycliques, brefs, etc. de Sa Sainteté Léon XIII','1|1764',665,'Bilingue latin-français
 Sept tomes',152,7);
+INSERT INTO "books" VALUES(3666,'Les Douze degrés de l''humilité','1|860',397,'Commentaire ascétique sur le chapitre VII de la règle de saint Benoît
+Éditions de la Source',152,1);
+INSERT INTO "books" VALUES(3667,'The Black Arrow','1|598',243,'En anglais
+Thomas Nelson and Sons Ltd
+Collection « Nelson Classics »',152,1);
+INSERT INTO "books" VALUES(3668,'Ecclesia','1|1765',474,'Encyclopédie populaire des connaissances religieuses
+Sous la direction de l''abbé R. Aigrain
+Librairie Bloud et Gay',152,1);
+INSERT INTO "books" VALUES(3669,'Familiar Studies of Men and Books','1|598',666,'En anglais',152,1);
+INSERT INTO "books" VALUES(3670,'Misal Romano diario latino-castellano y devocionario','1|1766',667,'Bilingue latin-espagnol
+Propios de España y América
+Dispuesto por el Rvdo. Eudaldo Serra
+1957',152,1);
+INSERT INTO "books" VALUES(3671,'Précis de théologie ascétique et mystique','1|1767',650,'Cinquième édition
+Desclée et Cie',152,1);
+INSERT INTO "books" VALUES(3672,'Les Méditations de la vie du Christ','1|1388',314,'Bilingue latin-français
+Traduites en français par Henri de Riancey
+Deux tomes réunis en un seul volume
+Librairie Poussielgue-Rusand, et chez J.-B. Pélagaud et Cie',152,1);
+INSERT INTO "books" VALUES(3673,'Apologia pro vita sua','1|1730',662,'En anglais, malgré le titre latin
+J. M. Dent & Sons',152,1);
+INSERT INTO "books" VALUES(3674,'Écrits sur la musique et l''éducation musicale','1|1768',395,'Durand et Cie',152,1);
+INSERT INTO "books" VALUES(3675,'Encyclique Spiritus Paraclitus','1|1769',668,'Sur la lecture et l''étude des Saintes Écritures',152,1);
+INSERT INTO "books" VALUES(3676,'Actes de S. S. Pie X','1|1770',665,'Encycliques, motu proprio, brefs, allocutions, etc.
+Texte latin avec traduction française en regard
+Tomes I, II et IV uniquement
+Le tome II porte aussi « Éditions des Questions actuelles »',152,3);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8143,6 +8176,10 @@ INSERT INTO "books_backup" VALUES(3164,'Art poétique','1|237',24,'',139,1);
 INSERT INTO "books_backup" VALUES(3402,'Sa Majesté des Mouches','1|828',2,'Edition scolaire
 ',139,1);
 INSERT INTO "books_backup" VALUES(3427,'La Peur géante','1|1032',447,'',139,1);
+INSERT INTO "books_backup" VALUES(3672,'Méditations sur la vie de Jésus-Christ','1|1388',314,'Bilingue latin-français
+Traduites en français par Henri de Riancey
+Deux tomes réunis en un seul volume
+Librairie Poussielgue-Rusand, et chez J.-B. Pélagaud et Cie',152,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
@@ -9116,5 +9153,8 @@ INSERT INTO "publisher" VALUES(662,'J. M. Dent');
 INSERT INTO "publisher" VALUES(663,'Espasa-Calpe');
 INSERT INTO "publisher" VALUES(664,'Augustin Manavit');
 INSERT INTO "publisher" VALUES(665,'Maison de la Bonne Presse');
+INSERT INTO "publisher" VALUES(666,'Chatto and Windus');
+INSERT INTO "publisher" VALUES(667,'Editorial Balmes');
+INSERT INTO "publisher" VALUES(668,'Mignard');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
