@@ -1780,6 +1780,8 @@ INSERT INTO "authors" VALUES(1774,'François-Pascal','Dutripon');
 INSERT INTO "authors" VALUES(1775,'Guy','Martinière');
 INSERT INTO "authors" VALUES(1776,'Consuelo','Varela');
 INSERT INTO "authors" VALUES(1777,'Guy','Pillard');
+INSERT INTO "authors" VALUES(1778,'Udo','Gümpel');
+INSERT INTO "authors" VALUES(1779,'Emmanuel-Yves','Monin');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -7004,6 +7006,13 @@ Barri-Ducis (Bar-le-Duc), Ludovicus Guérin, 1874',144,1);
 INSERT INTO "books" VALUES(3689,'L''État du monde en 1492','2|1775|1776',67,'Sous la direction de Guy Martinière et Consuelo Varela
 Avec la Sociedad Estatal para la Ejecución de Programas del Quinto Centenario',152,1);
 INSERT INTO "books" VALUES(3690,'Mythologie des Deux-Sèvres','1|1777',670,'Brissaud, librairie « Le Bouquiniste », Poitiers',152,1);
+INSERT INTO "books" VALUES(3691,'Le Grand Guide de Rome','1|1778',20,'Sous la direction d''Udo Gümpel
+Traduit de l''anglais par Dominique Lablanche et Pierre de Laubier
+Collection « Bibliothèque du voyageur »
+Paris, 1989',152,1);
+INSERT INTO "books" VALUES(3692,'Hiéroglyphes français et langue des oiseaux','1|1779',671,'Illustré avec le concours des enlumineurs du Moyen Âge, et mis en livre par ses amis du Point-d''Eau
+ISBN 2-905070-00-5
+Paris, 1982 (probablement la première édition)',152,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -9204,5 +9213,6 @@ INSERT INTO "publisher" VALUES(667,'Editorial Balmes');
 INSERT INTO "publisher" VALUES(668,'Mignard');
 INSERT INTO "publisher" VALUES(669,'J. Ferenczi et fils');
 INSERT INTO "publisher" VALUES(670,'Brissaud');
+INSERT INTO "publisher" VALUES(671,'Le Point d''eau');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
