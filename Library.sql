@@ -1761,6 +1761,8 @@ INSERT INTO "authors" VALUES(1755,'Luis (Fray)','de León');
 INSERT INTO "authors" VALUES(1756,'Ferdinand','Prat');
 INSERT INTO "authors" VALUES(1757,'René','Benjamin');
 INSERT INTO "authors" VALUES(1758,'Jean (Saint)','d''Avila');
+INSERT INTO "authors" VALUES(1759,'Étienne','Drioton');
+INSERT INTO "authors" VALUES(1760,'Jean','Delumeau');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6875,6 +6877,8 @@ INSERT INTO "books" VALUES(3660,'Epistolario espiritual','1|1758',663,'En espagn
 Édition et notes de Don Vicente García de Diego
 Collection « Clásicos castellanos »
 Madrid',149,1);
+INSERT INTO "books" VALUES(3661,'Les Pharaons à la conquête de l''art','2|1759|422',99,'Une histoire complète de l''art égyptien',150,1);
+INSERT INTO "books" VALUES(3662,'La Civilisation de la Renaissance','1|1760',23,'Collection « Les Grandes Civilisations »',150,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8167,6 +8171,7 @@ INSERT INTO "boxes" VALUES(146,'Callista',40,3,'A');
 INSERT INTO "boxes" VALUES(147,'Marmion',40,1,'A');
 INSERT INTO "boxes" VALUES(148,'Foch',40,4,'A');
 INSERT INTO "boxes" VALUES(149,'Démagogues',41,1,'A');
+INSERT INTO "boxes" VALUES(150,'Pharaons',42,2,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -8307,6 +8312,7 @@ INSERT INTO "libraries" VALUES(38,'Escalier vert gauche','En montant vers l''org
 INSERT INTO "libraries" VALUES(39,'Espagnole','Salon, à droite de la vierge de Botticelli',7,3);
 INSERT INTO "libraries" VALUES(40,'Chêne','À côté de la fenêtre de la chambre d''amis',4,1);
 INSERT INTO "libraries" VALUES(41,'Aliborons','Deuxième à gauche en partant de la petite fenêtre de la chambre d''orgue',4,1);
+INSERT INTO "libraries" VALUES(42,'Léon XIII','Troisième à gauche en partant de la petite fenêtre de la chambre d''orgue',4,1);
 CREATE TABLE libraries_backup( id integer, name text, place text, lines integer, columns integer);
 INSERT INTO "libraries_backup" VALUES(7,'Auguste','Bureau
 Première bibliothèque en partant de la gauche',3,1);
