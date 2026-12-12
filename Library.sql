@@ -1790,6 +1790,22 @@ INSERT INTO "authors" VALUES(1784,'Giosuè','Carducci');
 INSERT INTO "authors" VALUES(1785,'Rudolf','Eucken');
 INSERT INTO "authors" VALUES(1786,'Selma','Lagerlöf');
 INSERT INTO "authors" VALUES(1787,'Paul','Heyse');
+INSERT INTO "authors" VALUES(1788,'Gerhart','Hauptmann');
+INSERT INTO "authors" VALUES(1789,'Rabindranath','Tagore');
+INSERT INTO "authors" VALUES(1790,'Verner','von Heidenstam');
+INSERT INTO "authors" VALUES(1791,'Karl','Gjellerup');
+INSERT INTO "authors" VALUES(1792,'Henrik','Pontoppidan');
+INSERT INTO "authors" VALUES(1793,'Carl','Spitteler');
+INSERT INTO "authors" VALUES(1794,'Knut','Hamsun');
+INSERT INTO "authors" VALUES(1795,'Jacinto','Benavente');
+INSERT INTO "authors" VALUES(1796,'William Butler','Yeats');
+INSERT INTO "authors" VALUES(1797,'Ladislas','Reymont');
+INSERT INTO "authors" VALUES(1798,'George Bernard','Shaw');
+INSERT INTO "authors" VALUES(1799,'Grazia','Deledda');
+INSERT INTO "authors" VALUES(1800,'Henri','Bergson');
+INSERT INTO "authors" VALUES(1801,'Sigrid','Undset');
+INSERT INTO "authors" VALUES(1802,'Sinclair','Lewis');
+INSERT INTO "authors" VALUES(1803,'Erik-Axel','Karlfeldt');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -7054,6 +7070,69 @@ Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,
 INSERT INTO "books" VALUES(3703,'L''Arrabbiata ; Le Garde-vignes ; Résurrection','1|1787',672,'Collection « Prix Nobel de littérature », lauréat 1910
 Réalisée par les Presses du Compagnonnage
 Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',154,1);
+INSERT INTO "books" VALUES(3704,'L''Oiseau bleu','1|1382',672,'Collection « Prix Nobel de littérature », lauréat 1911
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3705,'Le Mécréant de Soana','1|1788',672,'Collection « Prix Nobel de littérature », lauréat 1912
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3706,'À quatre voix','1|1789',672,'Collection « Prix Nobel de littérature », lauréat 1913
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3707,'Colas Breugnon','1|731',672,'Collection « Prix Nobel de littérature », lauréat 1915
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3708,'Les Carolins','1|1790',672,'Collection « Prix Nobel de littérature », lauréat 1916
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3709,'Minna','1|1791',672,'Collection « Prix Nobel de littérature », lauréat 1917
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3710,'Le Visiteur royal','1|1792',672,'Collection « Prix Nobel de littérature », lauréat 1917
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3711,'Prométhée et Épiméthée','1|1793',672,'Collection « Prix Nobel de littérature », lauréat 1919
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3712,'La Faim','1|1794',672,'Collection « Prix Nobel de littérature », lauréat 1920
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3713,'Le Crime de Sylvestre Bonnard','1|934',672,'Collection « Prix Nobel de littérature », lauréat 1921
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3714,'Les Intérêts créés ; Roses d''automne','1|1795',672,'Collection « Prix Nobel de littérature », lauréat 1922
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',155,1);
+INSERT INTO "books" VALUES(3715,'Théâtre','1|1796',672,'Collection « Prix Nobel de littérature », lauréat 1923
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3716,'L''Apostolat du knout ; Nouvelles','1|1797',672,'Collection « Prix Nobel de littérature », lauréat 1924
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3717,'Sainte Jeanne ; Pygmalion','1|1798',672,'Collection « Prix Nobel de littérature », lauréat 1925
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3718,'Les Tentations','1|1799',672,'Collection « Prix Nobel de littérature », lauréat 1926
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3719,'L''Évolution créatrice','1|1800',672,'Collection « Prix Nobel de littérature », lauréat 1927
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3720,'Printemps','1|1801',672,'Collection « Prix Nobel de littérature », lauréat 1928
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3721,'La Mort à Venise','1|80',672,'Collection « Prix Nobel de littérature », lauréat 1929
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3722,'Babbitt','1|1802',672,'Collection « Prix Nobel de littérature », lauréat 1930
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3723,'Poèmes','1|1803',672,'Collection « Prix Nobel de littérature », lauréat 1931
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3724,'Le Propriétaire','1|645',672,'Collection « Prix Nobel de littérature », lauréat 1932
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8435,6 +8514,8 @@ INSERT INTO "boxes" VALUES(151,'The Ultimate Hitchhiker''s Guide to the Galaxy',
 INSERT INTO "boxes" VALUES(152,'Ecclesia',42,1,'A');
 INSERT INTO "boxes" VALUES(153,'Dostoïevski',41,2,'A');
 INSERT INTO "boxes" VALUES(154,'Nils Holgersson',41,3,'A');
+INSERT INTO "boxes" VALUES(155,'Prix Nobel 1911-1922',41,4,'A');
+INSERT INTO "boxes" VALUES(156,'Prix Nobel 1923-1932',42,4,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
