@@ -1753,6 +1753,11 @@ INSERT INTO "authors" VALUES(1747,'Charles','Borromée (saint)');
 INSERT INTO "authors" VALUES(1748,'Guillermo','Díaz-Plaja');
 INSERT INTO "authors" VALUES(1749,'J.','Touzard');
 INSERT INTO "authors" VALUES(1750,'Maître Eckhart','');
+INSERT INTO "authors" VALUES(1751,'Gervais','Dumeige');
+INSERT INTO "authors" VALUES(1752,'Jonathan','Swift');
+INSERT INTO "authors" VALUES(1753,'Francis','Jammes');
+INSERT INTO "authors" VALUES(1754,'Julien','Gracq');
+INSERT INTO "authors" VALUES(1755,'Luis (Fray)','de León');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6792,6 +6797,46 @@ Traduit de l''anglais par Teodor de Wyzewa
 Tampon « Bibliothèque Sainte-Marie, Chavagnes-en-Paillers (Vendée) »',148,1);
 INSERT INTO "books" VALUES(3636,'Traités et sermons','1|1750',186,'Traduits de l''allemand par F. A. et J. M., introduction de M. de Gandillac
 Collection « Philosophie de l''esprit »',148,1);
+INSERT INTO "books" VALUES(3637,'La Foi catholique','1|1751',520,'Textes doctrinaux du Magistère de l''Église
+Traduits et présentés par Gervais Dumeige, S. J.
+Éditions de l''Orante, Paris',149,1);
+INSERT INTO "books" VALUES(3638,'Les Écrits des Pères apostoliques','collective',246,'Annotés par François Louvel, o. p.
+Préface de Louis Bouyer, de l''Oratoire
+Introduction de Claude Mondésert, s. j.
+Collection « Chrétiens de tous les temps »',149,1);
+INSERT INTO "books" VALUES(3639,'Gulliver''s Travels','1|1752',651,'En anglais
+Introduction de Peter Quennell
+Collins, Londres et Glasgow',149,1);
+INSERT INTO "books" VALUES(3640,'Historiettes','1|1381',20,'La Pléiade
+Tome I uniquement
+Texte intégral établi et annoté par Antoine Adam
+Tampon « Bibliothèque Séminaire Rabat-Souissi (Maroc) »',149,1);
+INSERT INTO "books" VALUES(3641,'Le Roman du lièvre','1|1753',91,'Clara d''Ellébeuse - Almaïde d''Étremont - Des choses - Contes - Notes sur des oasis et sur Alger - Le 15 août à Lourdes - Deux proses - Notes sur Jean-Jacques Rousseau et Mme de Warens',149,1);
+INSERT INTO "books" VALUES(3642,'Conférences spirituelles','1|1192',470,'Neuvième édition
+Retaux-Bray, libraire-éditeur
+Paris, 1886',149,1);
+INSERT INTO "books" VALUES(3643,'Les Nécromanciens','1|1030',108,'Roman traduit de l''anglais par Maurice de Coppet
+Paris, 1926',149,1);
+INSERT INTO "books" VALUES(3644,'Romans, récits et contes','1|942',167,'Omnibus / Plon
+Rémi des Rauches
+Raboliot
+Rroû
+La Dernière Harde
+Le Jardin dans l''île
+Images pour un jardin sans murs
+La Boîte à pêche
+Derrière les collines
+Beau-François
+La Forêt perdue',149,1);
+INSERT INTO "books" VALUES(3645,'Asmodée','1|789',56,'Pièce en cinq actes',149,1);
+INSERT INTO "books" VALUES(3646,'Le Pied de la Croix','1|1192',470,'Ou les Douleurs de Marie
+Huitième édition
+Paris, 1872',149,1);
+INSERT INTO "books" VALUES(3647,'La Presqu''île','1|1754',547,'',149,1);
+INSERT INTO "books" VALUES(3648,'Œuvres mystiques','1|1214',353,'Traduction nouvelle par le P. G. Thiriot, des Frères Prêcheurs',149,1);
+INSERT INTO "books" VALUES(3649,'Poèmes','1|1755',22,'Bilingue espagnol-français
+Texte espagnol présenté et traduit par Pierre Darmangeat
+Collection « Le Don des langues »',149,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8083,6 +8128,7 @@ INSERT INTO "boxes" VALUES(145,'Lycurgue',40,2,'A');
 INSERT INTO "boxes" VALUES(146,'Callista',40,3,'A');
 INSERT INTO "boxes" VALUES(147,'Marmion',40,1,'A');
 INSERT INTO "boxes" VALUES(148,'Foch',40,4,'A');
+INSERT INTO "boxes" VALUES(149,'Démagogues',41,1,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -8222,6 +8268,7 @@ INSERT INTO "libraries" VALUES(37,'Bible du bureau','Une étagère au-dessus du 
 INSERT INTO "libraries" VALUES(38,'Escalier vert gauche','En montant vers l''orgue',4,1);
 INSERT INTO "libraries" VALUES(39,'Espagnole','Salon, à droite de la vierge de Botticelli',7,3);
 INSERT INTO "libraries" VALUES(40,'Chêne','À côté de la fenêtre de la chambre d''amis',4,1);
+INSERT INTO "libraries" VALUES(41,'Aliborons','Deuxième à gauche en partant de la petite fenêtre de la chambre d''orgue',4,1);
 CREATE TABLE libraries_backup( id integer, name text, place text, lines integer, columns integer);
 INSERT INTO "libraries_backup" VALUES(7,'Auguste','Bureau
 Première bibliothèque en partant de la gauche',3,1);
