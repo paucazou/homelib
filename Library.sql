@@ -1766,6 +1766,7 @@ INSERT INTO "authors" VALUES(1760,'Jean','Delumeau');
 INSERT INTO "authors" VALUES(1761,'Alfred','Vacant');
 INSERT INTO "authors" VALUES(1762,'Eugène','Mangenot');
 INSERT INTO "authors" VALUES(1763,'Émile','Amann');
+INSERT INTO "authors" VALUES(1764,'Gioacchino','Pecci (Léon XIII)');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6406,7 +6407,7 @@ INSERT INTO "books" VALUES(3400,'Merveilles de l''ouest américain','collective'
 INSERT INTO "books" VALUES(3401,'Prince Valiant','1|1655',632,'10 volumes
 De 1939 à 1961',143,10);
 INSERT INTO "books" VALUES(3402,'Sa Majesté des Mouches','1|828',2,'Edition scolaire
-',139,1);
+',152,1);
 INSERT INTO "books" VALUES(3403,'L''art d''utiliser ses fautes','1|1656',336,'d''après saint François de Sales',141,1);
 INSERT INTO "books" VALUES(3404,'Les Quatre filles du Docteur March','1|1657',373,'',150,1);
 INSERT INTO "books" VALUES(3405,'Mémoires d''un rat','1|1658',71,'',140,1);
@@ -6433,7 +6434,7 @@ INSERT INTO "books" VALUES(3425,'Marie Mère de l''Église','2|1668|1669',634,'"
 Un argumentaire raisonné pour un nouveau regard sur l''histoire de l''Église et des évangiles',150,1);
 INSERT INTO "books" VALUES(3426,'The ultimate Hitchhiker''s guide to the Galaxy','1|1670',635,'With previously unseen archive material
 42nd Anniversay Edition',151,1);
-INSERT INTO "books" VALUES(3427,'La Peur géante','1|1032',447,'',139,1);
+INSERT INTO "books" VALUES(3427,'La Peur géante','1|1032',447,'',152,1);
 INSERT INTO "books" VALUES(3428,'Il était une fois... l''Homme','anonymous',636,'Tomes 1, 2, 3 et 26
 Mis de côté car jugés potentiellement néfastes pour les enfants.',139,NULL);
 INSERT INTO "books" VALUES(3429,'Il était une fois... l''Homme','anonymous',636,'Tomes 4 à 25
@@ -6923,6 +6924,8 @@ Tables générales (Bernard Loth et Albert Michel), trois fascicules seulement :
 Fascicule 9 : Hefner – Innocent XII
 Fascicule 11 : Jésuites – Juvernay (1963)
 Fascicule 12 : Kabale – Magie (1965)',139,33);
+INSERT INTO "books" VALUES(3665,'Lettres apostoliques, encycliques, brefs, etc. de Sa Sainteté Léon XIII','1|1764',665,'Bilingue latin-français
+Sept tomes',152,7);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8137,6 +8140,9 @@ INSERT INTO "books_backup" VALUES(3169,'Les Fourberies de Scapin','1|353',207,''
 INSERT INTO "books_backup" VALUES(3168,'Horace','1|425',61,'',139,1);
 INSERT INTO "books_backup" VALUES(3166,'Aurélia','1|455',222,'',139,1);
 INSERT INTO "books_backup" VALUES(3164,'Art poétique','1|237',24,'',139,1);
+INSERT INTO "books_backup" VALUES(3402,'Sa Majesté des Mouches','1|828',2,'Edition scolaire
+',139,1);
+INSERT INTO "books_backup" VALUES(3427,'La Peur géante','1|1032',447,'',139,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
@@ -8294,6 +8300,7 @@ INSERT INTO "boxes" VALUES(148,'Foch',40,4,'A');
 INSERT INTO "boxes" VALUES(149,'Démagogues',41,1,'A');
 INSERT INTO "boxes" VALUES(150,'Pharaons',42,2,'A');
 INSERT INTO "boxes" VALUES(151,'The Ultimate Hitchhiker''s Guide to the Galaxy',42,3,'A');
+INSERT INTO "boxes" VALUES(152,'Ecclesia',42,1,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -9108,5 +9115,6 @@ INSERT INTO "publisher" VALUES(661,'Maurice Dreyfous');
 INSERT INTO "publisher" VALUES(662,'J. M. Dent');
 INSERT INTO "publisher" VALUES(663,'Espasa-Calpe');
 INSERT INTO "publisher" VALUES(664,'Augustin Manavit');
+INSERT INTO "publisher" VALUES(665,'Maison de la Bonne Presse');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
