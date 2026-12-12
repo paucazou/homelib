@@ -1776,6 +1776,7 @@ INSERT INTO "authors" VALUES(1770,'Giuseppe','Sarto (Pie X)');
 INSERT INTO "authors" VALUES(1771,'Adhémar','d''Alès');
 INSERT INTO "authors" VALUES(1772,'Irénée (Saint)','de Lyon');
 INSERT INTO "authors" VALUES(1773,'Patrice','de La Tour du Pin');
+INSERT INTO "authors" VALUES(1774,'François-Pascal','Dutripon');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6986,6 +6987,17 @@ INSERT INTO "books" VALUES(3683,'Dostoïevski','1|211',47,'',153,1);
 INSERT INTO "books" VALUES(3684,'Démonstration de la prédication apostolique','1|1772',246,'Collection « Sources chrétiennes », n° 62',153,1);
 INSERT INTO "books" VALUES(3685,'Les Enseignements pontificaux : L''Église','collective',650,'Volume II uniquement
 Présentés par les moines de Solesmes',153,1);
+INSERT INTO "books" VALUES(3686,'Dom Guéranger, abbé de Solesmes','1|545',106,'Deux tomes : I et II
+Par un moine bénédictin de la congrégation de France (Dom Paul Delatte)
+Plon-Nourrit et Cie et G. Oudin et Cie
+Paris, 1910
+Doublon : un autre tome II est enregistré (fiche 2644)',153,2);
+INSERT INTO "books" VALUES(3687,'Enchiridion patristicum','1|1327',454,'Doublon : un autre exemplaire est enregistré (fiche 2617)',153,1);
+INSERT INTO "books" VALUES(3688,'Vulgatae editionis Bibliorum sacrorum Concordantiae','1|1774',552,'En latin
+Ad recognitionem jussu Sixti V Pontif. Max. Bibliis adhibitam
+Cura et studio F. P. Dutripon
+Editio quinta
+Barri-Ducis (Bar-le-Duc), Ludovicus Guérin, 1874',144,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
