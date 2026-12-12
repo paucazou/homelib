@@ -1774,6 +1774,8 @@ INSERT INTO "authors" VALUES(1768,'Georges','Favre');
 INSERT INTO "authors" VALUES(1769,'Giacomo','della Chiesa (Benoît XV)');
 INSERT INTO "authors" VALUES(1770,'Giuseppe','Sarto (Pie X)');
 INSERT INTO "authors" VALUES(1771,'Adhémar','d''Alès');
+INSERT INTO "authors" VALUES(1772,'Irénée (Saint)','de Lyon');
+INSERT INTO "authors" VALUES(1773,'Patrice','de La Tour du Pin');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6968,6 +6970,22 @@ Tome 2 : Fin justifie les moyens ? – Loi divine
 Tome 3 : Loi ecclésiastique – Pentateuque et Hexateuque
 Tome 4 : Persécutions – Zoroastre
 Tome III : Paris, Gabriel Beauchesne, 1916',139,4);
+INSERT INTO "books" VALUES(3678,'Raboliot','1|942',669,'Roman
+Prix Goncourt
+Collection « Le Livre moderne illustré »',153,1);
+INSERT INTO "books" VALUES(3679,'The Complete Works of William Shakespeare','1|252',651,'En anglais
+Collins',153,1);
+INSERT INTO "books" VALUES(3680,'El Cántico espiritual','1|904',663,'En espagnol
+Collection « Clásicos castellanos », n° 55
+Madrid, 1926',153,1);
+INSERT INTO "books" VALUES(3681,'La Théologie de saint Paul','1|1756',195,'Deux parties : première et deuxième
+Collection « Bibliothèque de théologie historique »',153,2);
+INSERT INTO "books" VALUES(3682,'Une somme de poésie','1|1773',20,'Tome I uniquement : Le Jeu de l''homme en lui-même
+Collection « nrf »',153,1);
+INSERT INTO "books" VALUES(3683,'Dostoïevski','1|211',47,'',153,1);
+INSERT INTO "books" VALUES(3684,'Démonstration de la prédication apostolique','1|1772',246,'Collection « Sources chrétiennes », n° 62',153,1);
+INSERT INTO "books" VALUES(3685,'Les Enseignements pontificaux : L''Église','collective',650,'Volume II uniquement
+Présentés par les moines de Solesmes',153,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8347,6 +8365,7 @@ INSERT INTO "boxes" VALUES(149,'Démagogues',41,1,'A');
 INSERT INTO "boxes" VALUES(150,'Pharaons',42,2,'A');
 INSERT INTO "boxes" VALUES(151,'The Ultimate Hitchhiker''s Guide to the Galaxy',42,3,'A');
 INSERT INTO "boxes" VALUES(152,'Ecclesia',42,1,'A');
+INSERT INTO "boxes" VALUES(153,'Dostoïevski',41,2,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -9165,5 +9184,6 @@ INSERT INTO "publisher" VALUES(665,'Maison de la Bonne Presse');
 INSERT INTO "publisher" VALUES(666,'Chatto and Windus');
 INSERT INTO "publisher" VALUES(667,'Editorial Balmes');
 INSERT INTO "publisher" VALUES(668,'Mignard');
+INSERT INTO "publisher" VALUES(669,'J. Ferenczi et fils');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
