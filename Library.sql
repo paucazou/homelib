@@ -1773,6 +1773,7 @@ INSERT INTO "authors" VALUES(1767,'Adolphe','Tanquerey');
 INSERT INTO "authors" VALUES(1768,'Georges','Favre');
 INSERT INTO "authors" VALUES(1769,'Giacomo','della Chiesa (Benoît XV)');
 INSERT INTO "authors" VALUES(1770,'Giuseppe','Sarto (Pie X)');
+INSERT INTO "authors" VALUES(1771,'Adhémar','d''Alès');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6959,6 +6960,14 @@ INSERT INTO "books" VALUES(3676,'Actes de S. S. Pie X','1|1770',665,'Encycliques
 Texte latin avec traduction française en regard
 Tomes I, II et IV uniquement
 Le tome II porte aussi « Éditions des Questions actuelles »',152,3);
+INSERT INTO "books" VALUES(3677,'Dictionnaire apologétique de la foi catholique','1|1771',195,'Contenant les preuves de la vérité de la religion et les réponses aux objections tirées des sciences humaines
+Sous la direction d''A. d''Alès, professeur à l''Institut catholique de Paris, avec un grand nombre de collaborateurs
+Quatre tomes :
+Tome 1 : Agnosticisme – Fin du monde
+Tome 2 : Fin justifie les moyens ? – Loi divine
+Tome 3 : Loi ecclésiastique – Pentateuque et Hexateuque
+Tome 4 : Persécutions – Zoroastre
+Tome III : Paris, Gabriel Beauchesne, 1916',139,4);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
