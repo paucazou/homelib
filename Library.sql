@@ -1806,6 +1806,8 @@ INSERT INTO "authors" VALUES(1800,'Henri','Bergson');
 INSERT INTO "authors" VALUES(1801,'Sigrid','Undset');
 INSERT INTO "authors" VALUES(1802,'Sinclair','Lewis');
 INSERT INTO "authors" VALUES(1803,'Erik-Axel','Karlfeldt');
+INSERT INTO "authors" VALUES(1804,'Henri','Leclercq');
+INSERT INTO "authors" VALUES(1805,'Henri-Irénée','Marrou');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -5869,7 +5871,7 @@ Latin',128,2);
 INSERT INTO "books" VALUES(2977,'Sainte Cécile et la société romaine','1|174',31,'',137,1);
 INSERT INTO "books" VALUES(2978,'Missale romanum 1911','collective',76,'Edition de 1911',128,1);
 INSERT INTO "books" VALUES(2979,'Sentences - Somme théologique','2|1506|953',551,'Quatre volumes
-Latin',144,4);
+Latin',128,4);
 INSERT INTO "books" VALUES(2980,'Theologia moralis','1|872',232,'Quatre volumes',137,4);
 INSERT INTO "books" VALUES(2981,'Saint François d''Assise','collective',106,'Gros et malcommode',137,1);
 INSERT INTO "books" VALUES(2982,'Sanctae Scripturae cursus completus','collective',232,'Douze volumes
@@ -6076,7 +6078,7 @@ INSERT INTO "books" VALUES(3140,'Le XIIIe siècle','1|23',14,'L''Apogée de la C
 INSERT INTO "books" VALUES(3141,'Clovis','1|1581',47,'',128,1);
 INSERT INTO "books" VALUES(3142,'Rome et la conquête du monde méditerranéen','1|1582',11,'Deux volumes',128,2);
 INSERT INTO "books" VALUES(3143,'Saint Louis','1|23',20,'',128,1);
-INSERT INTO "books" VALUES(3144,'Staline','1|1583',280,'',128,1);
+INSERT INTO "books" VALUES(3144,'Staline','1|1583',280,'',144,1);
 INSERT INTO "books" VALUES(3145,'Veillez et priez','1|1584',57,'Préface de Mgr Rey
 (Le moins qu''on puisse dire, c''est qu''on y trouve un peu de tout)',128,1);
 INSERT INTO "books" VALUES(3146,'L''Affirmation de l''Etat absolu','1|50',4,'1515 - 1652
@@ -6086,7 +6088,7 @@ Le Vè siècle
 Le IVème siècle et l''époque hellénistique',128,2);
 INSERT INTO "books" VALUES(3148,'Dans les forêts de Sibérie','1|1585',20,'',128,1);
 INSERT INTO "books" VALUES(3149,'François Ier et la Renaissance','1|512',415,'',128,1);
-INSERT INTO "books" VALUES(3150,'Algérie, Algérie, que me veux-tu ?','1|1586',326,'',128,1);
+INSERT INTO "books" VALUES(3150,'Algérie, Algérie, que me veux-tu ?','1|1586',326,'',144,1);
 INSERT INTO "books" VALUES(3151,'Précis de grammaire latine','1|153',71,'Exemplaire d''Audrey',128,1);
 INSERT INTO "books" VALUES(3152,'Albert Camus et les Algériens','1|1586',326,'Noces ou divorce ?',128,1);
 INSERT INTO "books" VALUES(3153,'Pour le réenchantement du monde','1|218',176,'Une introduction à Chesterton',128,1);
@@ -6101,8 +6103,8 @@ INSERT INTO "books" VALUES(3159,'Histoire du christianisme','collective',99,'Deu
 7 - De la réforme à la Réformation (1450 - 1530)',128,2);
 INSERT INTO "books" VALUES(3160,'Histoire romaine - Tome 1','1|1591',47,'Des origines à Auguste',128,1);
 INSERT INTO "books" VALUES(3161,'Les pilleurs de sarcophages','1|941',18,'',127,1);
-INSERT INTO "books" VALUES(3162,'Émile','1|217',24,'ou de l''Éducation',128,1);
-INSERT INTO "books" VALUES(3163,'Les Paradis artificiels','1|314',24,'',128,1);
+INSERT INTO "books" VALUES(3162,'Émile','1|217',24,'ou de l''Éducation',144,1);
+INSERT INTO "books" VALUES(3163,'Les Paradis artificiels','1|314',24,'',144,1);
 INSERT INTO "books" VALUES(3164,'Art poétique','1|237',24,'',151,1);
 INSERT INTO "books" VALUES(3165,'Énéide','1|238',18,'Traduction de Lefaure et Laigneau',151,1);
 INSERT INTO "books" VALUES(3166,'Aurélia','1|455',222,'',151,1);
@@ -6112,18 +6114,18 @@ INSERT INTO "books" VALUES(3169,'Les Fourberies de Scapin','1|353',207,'',151,1)
 INSERT INTO "books" VALUES(3170,'Dom Juan','1|353',61,'',151,1);
 INSERT INTO "books" VALUES(3171,'Une partie de campagne','1|480',18,'Avec le scénario du film de Jean Renoir',151,1);
 INSERT INTO "books" VALUES(3172,'Les Confessions','1|217',18,'Livres I à VI',151,1);
-INSERT INTO "books" VALUES(3173,'Poétique','1|673',18,'',128,1);
-INSERT INTO "books" VALUES(3174,'Le Spleen de Paris','1|314',18,'Petits poèmes en prose',128,1);
-INSERT INTO "books" VALUES(3175,'Noces','1|384',20,'suivi de L''Été',128,1);
+INSERT INTO "books" VALUES(3173,'Poétique','1|673',18,'',144,1);
+INSERT INTO "books" VALUES(3174,'Le Spleen de Paris','1|314',18,'Petits poèmes en prose',144,1);
+INSERT INTO "books" VALUES(3175,'Noces','1|384',20,'suivi de L''Été',144,1);
 INSERT INTO "books" VALUES(3176,'Larousse de poche','collective',61,'Noms propres et communs - précis de grammaire',139,1);
 INSERT INTO "books" VALUES(3177,'Paris pratique par arrondissement','collective',610,'',127,1);
 INSERT INTO "books" VALUES(3178,'Le grand secret','1|817',59,'',128,1);
 INSERT INTO "books" VALUES(3179,'La Vénus à la fourrure','1|1594',180,'Mettre hors de la portée des enfants',151,1);
-INSERT INTO "books" VALUES(3180,'Hedda Gabler','1|1595',20,'',128,1);
+INSERT INTO "books" VALUES(3180,'Hedda Gabler','1|1595',20,'',144,1);
 INSERT INTO "books" VALUES(3181,'L''amant de lady Chatterley','1|1596',20,'',151,1);
-INSERT INTO "books" VALUES(3182,'Richelieu','1|1597',611,'La Foi dans la France',128,1);
-INSERT INTO "books" VALUES(3183,'Histoire des idées politiques','1|1598',11,'Deux volumes',128,2);
-INSERT INTO "books" VALUES(3184,'La Mésopotamie','1|1599',291,'',128,1);
+INSERT INTO "books" VALUES(3182,'Richelieu','1|1597',611,'La Foi dans la France',144,1);
+INSERT INTO "books" VALUES(3183,'Histoire des idées politiques','1|1598',11,'Deux volumes',144,2);
+INSERT INTO "books" VALUES(3184,'La Mésopotamie','1|1599',291,'',144,1);
 INSERT INTO "books" VALUES(3185,'Grammaire grecque','1|11',6,'',139,1);
 INSERT INTO "books" VALUES(3186,'Les mots latins','1|580',6,'',139,1);
 INSERT INTO "books" VALUES(3187,'Les XVIè et XVIIè siècles','collective',209,'Histoire moderne',139,1);
@@ -7133,6 +7135,39 @@ Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,
 INSERT INTO "books" VALUES(3724,'Le Propriétaire','1|645',672,'Collection « Prix Nobel de littérature », lauréat 1932
 Réalisée par les Presses du Compagnonnage
 Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',156,1);
+INSERT INTO "books" VALUES(3725,'Dictionnaire d''archéologie chrétienne et de liturgie','3|1377|1804|1805',398,'Publié par dom Fernand Cabrol et dom Henri Leclercq, avec le concours d''un grand nombre de collaborateurs ; à partir du tome 14, 2e partie, sous la direction d''Henri Marrou
+Paris, 1905-1953
+Complet : quinze tomes en trente volumes (chaque tome en deux parties)
+Tome 1, 1re partie : A – Amende
+Tome 1, 2e partie : Amict – Azymes
+Tome 2, 1re partie : B
+Tome 2, 2e partie : C – Césène
+Tome 3, 1re partie : Chainage – Chypre
+Tome 3, 2e partie : Ciacconio – Cyzique
+Tome 4, 1re partie : D – Domestici
+Tome 4, 2e partie : Dominicale – Employé
+Tome 5, 1re partie : Encaustique – Feux
+Tome 5, 2e partie : Fiançailles – Fustel de Coulanges
+Tome 6, 1re partie : G – Gotha
+Tome 6, 2e partie : Gothicum – Hypsistariens
+Tome 7, 1re partie : I – Invitatoire
+Tome 7, 2e partie : Iona – Jubilus
+Tome 8, 1re partie : Judaïsme – Latin
+Tome 8, 2e partie : Latran – Lexique
+Tome 9, 1re partie : Lexique – Listes épiscopales
+Tome 9, 2e partie : Lit – Lydie
+Tome 10, 1re partie : Lyon – Manosque
+Tome 10, 2e partie : Mans (Le) – Maximin (Saint-)
+Tome 11, 1re partie : Maximum (Édit de) – Miniaturistes
+Tome 11, 2e partie : Minister altaris – Monza
+Tome 12, 1re partie : Mora vocis – Noé
+Tome 12, 2e partie : Noirmoutier – Orvieto
+Tome 13, 1re partie : Os – Papyrus
+Tome 13, 2e partie : Pâques – Peinture
+Tome 14, 1re partie : Peiresc – Porter
+Tome 14, 2e partie : Portier – Rome
+Tome 15, 1re partie : Ronchinne – Smedt (de)
+Tome 15, 2e partie : Smyrne – Zraïa',144,30);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8354,6 +8389,19 @@ INSERT INTO "books_backup" VALUES(3672,'Méditations sur la vie de Jésus-Christ
 Traduites en français par Henri de Riancey
 Deux tomes réunis en un seul volume
 Librairie Poussielgue-Rusand, et chez J.-B. Pélagaud et Cie',152,1);
+INSERT INTO "books_backup" VALUES(2979,'Sentences - Somme théologique','2|1506|953',551,'Quatre volumes
+Latin',144,4);
+INSERT INTO "books_backup" VALUES(3180,'Hedda Gabler','1|1595',20,'',128,1);
+INSERT INTO "books_backup" VALUES(3175,'Noces','1|384',20,'suivi de L''Été',128,1);
+INSERT INTO "books_backup" VALUES(3174,'Le Spleen de Paris','1|314',18,'Petits poèmes en prose',128,1);
+INSERT INTO "books_backup" VALUES(3173,'Poétique','1|673',18,'',128,1);
+INSERT INTO "books_backup" VALUES(3182,'Richelieu','1|1597',611,'La Foi dans la France',128,1);
+INSERT INTO "books_backup" VALUES(3163,'Les Paradis artificiels','1|314',24,'',128,1);
+INSERT INTO "books_backup" VALUES(3162,'Émile','1|217',24,'ou de l''Éducation',128,1);
+INSERT INTO "books_backup" VALUES(3150,'Algérie, Algérie, que me veux-tu ?','1|1586',326,'',128,1);
+INSERT INTO "books_backup" VALUES(3144,'Staline','1|1583',280,'',128,1);
+INSERT INTO "books_backup" VALUES(3184,'La Mésopotamie','1|1599',291,'',128,1);
+INSERT INTO "books_backup" VALUES(3183,'Histoire des idées politiques','1|1598',11,'Deux volumes',128,2);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
