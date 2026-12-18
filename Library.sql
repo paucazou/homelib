@@ -1808,6 +1808,8 @@ INSERT INTO "authors" VALUES(1802,'Sinclair','Lewis');
 INSERT INTO "authors" VALUES(1803,'Erik-Axel','Karlfeldt');
 INSERT INTO "authors" VALUES(1804,'Henri','Leclercq');
 INSERT INTO "authors" VALUES(1805,'Henri-Irénée','Marrou');
+INSERT INTO "authors" VALUES(1806,'Paulin de Nole','');
+INSERT INTO "authors" VALUES(1807,'Pierre','de Labriolle');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -7168,6 +7170,8 @@ Tome 14, 1re partie : Peiresc – Porter
 Tome 14, 2e partie : Portier – Rome
 Tome 15, 1re partie : Ronchinne – Smedt (de)
 Tome 15, 2e partie : Smyrne – Zraïa',144,30);
+INSERT INTO "books" VALUES(3726,'La Correspondance d''Ausone et de Paulin de Nole','3|1163|1806|1807',673,'Un épisode de la fin du paganisme
+Avec une étude critique, des notes et un appendice sur la question du christianisme d''Ausone',152,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -9386,5 +9390,6 @@ INSERT INTO "publisher" VALUES(669,'J. Ferenczi et fils');
 INSERT INTO "publisher" VALUES(670,'Brissaud');
 INSERT INTO "publisher" VALUES(671,'Le Point d''eau');
 INSERT INTO "publisher" VALUES(672,'Éditions Rombaldi');
+INSERT INTO "publisher" VALUES(673,'Bloud et Cie');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
