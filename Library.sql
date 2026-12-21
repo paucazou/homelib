@@ -1849,6 +1849,7 @@ INSERT INTO "authors" VALUES(1843,'Luca','Novelli');
 INSERT INTO "authors" VALUES(1844,'Mike J.','Corbishley');
 INSERT INTO "authors" VALUES(1845,'Alain','Duchesne');
 INSERT INTO "authors" VALUES(1846,'Thierry','Leguay');
+INSERT INTO "authors" VALUES(1847,'Charles','Maquet');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 INSERT INTO "authors_backup" VALUES(1818,'Anne','Thies');
@@ -7242,7 +7243,7 @@ Pulsars, quasars et trous noirs
 Les Astéroïdes',157,10);
 INSERT INTO "books" VALUES(3732,'Champignons d''Europe','1|1809',14,'Deux tomes',157,2);
 INSERT INTO "books" VALUES(3733,'Histoire générale de l''art','collective',24,'Deux tomes',157,2);
-INSERT INTO "books" VALUES(3734,'Dictionnaire analogique','collective',61,'',157,1);
+INSERT INTO "books" VALUES(3734,'Dictionnaire analogique','1|1847',61,'',157,1);
 INSERT INTO "books" VALUES(3735,'365 jeux et activités pour tous les jours de l''année','collective',676,'',157,1);
 INSERT INTO "books" VALUES(3736,'Les Gaulois','1|1812',4,'',157,1);
 INSERT INTO "books" VALUES(3737,'Le Livre des instruments de musique','2|1813|1814',20,'',157,1);
@@ -8551,6 +8552,7 @@ INSERT INTO "books_backup" VALUES(3749,'La Vie dans les cités antiques','collec
 INSERT INTO "books_backup" VALUES(3750,'Mythologie','collective',232,'Encyclopédie illustrée',157,1);
 INSERT INTO "books_backup" VALUES(3751,'Corée','collective',232,'5000 ans de création artistique',157,1);
 INSERT INTO "books_backup" VALUES(3752,'Qui mange qui','collective',232,'',157,1);
+INSERT INTO "books_backup" VALUES(3734,'Dictionnaire analogique','collective',61,'',157,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
