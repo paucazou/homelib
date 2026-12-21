@@ -1810,6 +1810,10 @@ INSERT INTO "authors" VALUES(1804,'Henri','Leclercq');
 INSERT INTO "authors" VALUES(1805,'Henri-Irénée','Marrou');
 INSERT INTO "authors" VALUES(1806,'Paulin de Nole','');
 INSERT INTO "authors" VALUES(1807,'Pierre','de Labriolle');
+INSERT INTO "authors" VALUES(1808,'Louis-Henri','Parias');
+INSERT INTO "authors" VALUES(1809,'Henri','Romagnesi');
+INSERT INTO "authors" VALUES(1810,'Jiří','Zahradník');
+INSERT INTO "authors" VALUES(1811,'František','Severa');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 CREATE TABLE books(
@@ -6119,7 +6123,7 @@ INSERT INTO "books" VALUES(3172,'Les Confessions','1|217',18,'Livres I à VI',15
 INSERT INTO "books" VALUES(3173,'Poétique','1|673',18,'',144,1);
 INSERT INTO "books" VALUES(3174,'Le Spleen de Paris','1|314',18,'Petits poèmes en prose',144,1);
 INSERT INTO "books" VALUES(3175,'Noces','1|384',20,'suivi de L''Été',144,1);
-INSERT INTO "books" VALUES(3176,'Larousse de poche','collective',61,'Noms propres et communs - précis de grammaire',139,1);
+INSERT INTO "books" VALUES(3176,'Larousse de poche','collective',61,'Noms propres et communs - précis de grammaire',157,1);
 INSERT INTO "books" VALUES(3177,'Paris pratique par arrondissement','collective',610,'',127,1);
 INSERT INTO "books" VALUES(3178,'Le grand secret','1|817',59,'',128,1);
 INSERT INTO "books" VALUES(3179,'La Vénus à la fourrure','1|1594',180,'Mettre hors de la portée des enfants',151,1);
@@ -6132,9 +6136,9 @@ INSERT INTO "books" VALUES(3185,'Grammaire grecque','1|11',6,'',139,1);
 INSERT INTO "books" VALUES(3186,'Les mots latins','1|580',6,'',139,1);
 INSERT INTO "books" VALUES(3187,'Les XVIè et XVIIè siècles','collective',209,'Histoire moderne',139,1);
 INSERT INTO "books" VALUES(3188,'Dictionnaire de poche espagnol','collective',61,'Espagnol - Français
-Français - Espagnol',139,1);
+Français - Espagnol',157,1);
 INSERT INTO "books" VALUES(3189,'Dictionnaire de poche Portugais','collective',61,'Portugais - Français
-Français - Portugais',139,1);
+Français - Portugais',157,1);
 INSERT INTO "books" VALUES(3190,'Le Moyen - Âge','collective',209,'IVè - Xè siècle',139,1);
 INSERT INTO "books" VALUES(3191,'Dictionnaire des membres du comité de Salut public','1|1600',45,'',139,1);
 INSERT INTO "books" VALUES(3192,'Histoire passionnée de la France','1|1601',25,'',139,1);
@@ -7030,7 +7034,7 @@ INSERT INTO "books" VALUES(3688,'Vulgatae editionis Bibliorum sacrorum Concordan
 Ad recognitionem jussu Sixti V Pontif. Max. Bibliis adhibitam
 Cura et studio F. P. Dutripon
 Editio quinta
-Barri-Ducis (Bar-le-Duc), Ludovicus Guérin, 1874',144,1);
+Barri-Ducis (Bar-le-Duc), Ludovicus Guérin, 1874',157,1);
 INSERT INTO "books" VALUES(3689,'L''État du monde en 1492','2|1775|1776',67,'Sous la direction de Guy Martinière et Consuelo Varela
 Avec la Sociedad Estatal para la Ejecución de Programas del Quinto Centenario',152,1);
 INSERT INTO "books" VALUES(3690,'Mythologie des Deux-Sèvres','1|1777',670,'Brissaud, librairie « Le Bouquiniste », Poitiers',152,1);
@@ -7172,6 +7176,55 @@ Tome 15, 1re partie : Ronchinne – Smedt (de)
 Tome 15, 2e partie : Smyrne – Zraïa',144,30);
 INSERT INTO "books" VALUES(3726,'La Correspondance d''Ausone et de Paulin de Nole','3|1163|1806|1807',673,'Un épisode de la fin du paganisme
 Avec une étude critique, des notes et un appendice sur la question du christianisme d''Ausone',152,1);
+INSERT INTO "books" VALUES(3727,'Encyclopaedia Universalis','collective',608,'Un volume Index et les volumes Corpus 1 à 23
+Vingt-quatre volumes',157,24);
+INSERT INTO "books" VALUES(3728,'Les Clefs de la musique','collective',232,'Cinq volumes :
+Les Compositeurs (1)
+Les Compositeurs (2)
+La Musique dans la vie
+Histoire de la musique
+Danses et chants traditionnels',157,5);
+INSERT INTO "books" VALUES(3729,'Histoire universelle des explorations','1|1808',674,'Publiée sous la direction de Louis-Henri Parias
+Préface de Lucien Febvre
+Six tomes
+Tome 5 : Exploration de l''espace
+Tome 6 : Exploration du système solaire',157,6);
+INSERT INTO "books" VALUES(3730,'Dictionnaire de la langue française','1|216',232,'Sept tomes
+Autre édition que celle de l''étagère Grandgousier (Choucas)
+Reliure de bibliothèque, cotés « 030 LIT »',157,7);
+INSERT INTO "books" VALUES(3731,'Bibliothèque de l''univers','1|758',24,'Père Castor-Flammarion
+Dix volumes :
+Mars, notre mystérieuse voisine
+Mercure, la planète rapide
+Uranus, la planète couchée
+Y a-t-il de la vie sur les autres planètes ?
+La Terre, notre base de départ
+Guide pour observer le ciel
+Les comètes ont-elles tué les dinosaures ?
+Satellites et sondes spatiales
+Pulsars, quasars et trous noirs
+Les Astéroïdes',157,10);
+INSERT INTO "books" VALUES(3732,'Champignons','1|1809',14,'Deux tomes',157,2);
+INSERT INTO "books" VALUES(3733,'Histoire générale de l''art','collective',24,'Deux tomes',157,2);
+INSERT INTO "books" VALUES(3734,'Dictionnaire analogique','collective',61,'',157,1);
+INSERT INTO "books" VALUES(3735,'365 jeux et activités pour tous les jours de l''année','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3736,'Les Gaulois','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3737,'Le Livre des instruments de musique','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3738,'Un orchestre et ses instruments','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3739,'Le Livre des bords de mer','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3740,'Les Migrations','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3741,'Les Insectes en famille','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3742,'Le Livre des costumes','collective',232,'Tome 1',157,1);
+INSERT INTO "books" VALUES(3743,'Guide des insectes','2|1810|1811',232,'',157,1);
+INSERT INTO "books" VALUES(3744,'L''Âge des grandes découvertes','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3745,'Chez nous au Moyen Âge','collective',24,'Castor Doc',157,1);
+INSERT INTO "books" VALUES(3746,'Le Livre de la ville','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3747,'Histoire de l''économie','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3748,'Dictionnaire de l''histoire de France','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3749,'La Vie dans les cités antiques','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3750,'Mythologie','collective',232,'Encyclopédie illustrée',157,1);
+INSERT INTO "books" VALUES(3751,'Corée','collective',232,'5000 ans de création artistique',157,1);
+INSERT INTO "books" VALUES(3752,'Qui mange qui','collective',232,'',157,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8406,6 +8459,16 @@ INSERT INTO "books_backup" VALUES(3150,'Algérie, Algérie, que me veux-tu ?','1
 INSERT INTO "books_backup" VALUES(3144,'Staline','1|1583',280,'',128,1);
 INSERT INTO "books_backup" VALUES(3184,'La Mésopotamie','1|1599',291,'',128,1);
 INSERT INTO "books_backup" VALUES(3183,'Histoire des idées politiques','1|1598',11,'Deux volumes',128,2);
+INSERT INTO "books_backup" VALUES(3688,'Vulgatae editionis Bibliorum sacrorum Concordantiae','1|1774',552,'En latin
+Ad recognitionem jussu Sixti V Pontif. Max. Bibliis adhibitam
+Cura et studio F. P. Dutripon
+Editio quinta
+Barri-Ducis (Bar-le-Duc), Ludovicus Guérin, 1874',144,1);
+INSERT INTO "books_backup" VALUES(3176,'Larousse de poche','collective',61,'Noms propres et communs - précis de grammaire',139,1);
+INSERT INTO "books_backup" VALUES(3188,'Dictionnaire de poche espagnol','collective',61,'Espagnol - Français
+Français - Espagnol',139,1);
+INSERT INTO "books_backup" VALUES(3189,'Dictionnaire de poche Portugais','collective',61,'Portugais - Français
+Français - Portugais',139,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
@@ -8568,6 +8631,7 @@ INSERT INTO "boxes" VALUES(153,'Dostoïevski',41,2,'A');
 INSERT INTO "boxes" VALUES(154,'Nils Holgersson',41,3,'A');
 INSERT INTO "boxes" VALUES(155,'Prix Nobel 1911-1922',41,4,'A');
 INSERT INTO "boxes" VALUES(156,'Prix Nobel 1923-1932',42,4,'A');
+INSERT INTO "boxes" VALUES(157,'Universalis',38,5,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -8704,7 +8768,7 @@ INSERT INTO "libraries" VALUES(34,'Perceuse','Au-dessus des bibliothèques de la
 INSERT INTO "libraries" VALUES(35,'Escalier','Au-dessus de la fenêtre de l''escalier',1,1);
 INSERT INTO "libraries" VALUES(36,'Jules Verne','Salle de jeux, sous l''escalier',1,1);
 INSERT INTO "libraries" VALUES(37,'Bible du bureau','Une étagère au-dessus du bureau de Mme',1,1);
-INSERT INTO "libraries" VALUES(38,'Escalier vert gauche','En montant vers l''orgue',4,1);
+INSERT INTO "libraries" VALUES(38,'Escalier vert gauche','En montant vers l''orgue',5,1);
 INSERT INTO "libraries" VALUES(39,'Espagnole','Salon, à droite de la vierge de Botticelli',7,3);
 INSERT INTO "libraries" VALUES(40,'Chêne','À côté de la fenêtre de la chambre d''amis',4,1);
 INSERT INTO "libraries" VALUES(41,'Aliborons','Deuxième à gauche en partant de la petite fenêtre de la chambre d''orgue',4,1);
@@ -8715,6 +8779,7 @@ Première bibliothèque en partant de la gauche',3,1);
 INSERT INTO "libraries_backup" VALUES(6,'Caligula','Bureau
 Bibus de droite',3,1);
 INSERT INTO "libraries_backup" VALUES(38,'Escalier vert gauche','En montant vers l''orgue',3,1);
+INSERT INTO "libraries_backup" VALUES(38,'Escalier vert gauche','En montant vers l''orgue',4,1);
 CREATE TABLE publisher(
 id INTEGER PRIMARY KEY,
 name TEXT);
@@ -9391,5 +9456,6 @@ INSERT INTO "publisher" VALUES(670,'Brissaud');
 INSERT INTO "publisher" VALUES(671,'Le Point d''eau');
 INSERT INTO "publisher" VALUES(672,'Éditions Rombaldi');
 INSERT INTO "publisher" VALUES(673,'Bloud et Cie');
+INSERT INTO "publisher" VALUES(674,'Nouvelle Librairie de France');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
