@@ -1837,6 +1837,18 @@ INSERT INTO "authors" VALUES(1831,'Vittorio','Giudici');
 INSERT INTO "authors" VALUES(1832,'Anne','Theis');
 INSERT INTO "authors" VALUES(1833,'Hélène','Sabbah');
 INSERT INTO "authors" VALUES(1834,'Anthony','Rowley');
+INSERT INTO "authors" VALUES(1835,'Peter','Connolly');
+INSERT INTO "authors" VALUES(1836,'Hazel','Dodge');
+INSERT INTO "authors" VALUES(1837,'Chewon','Kim');
+INSERT INTO "authors" VALUES(1838,'Won-Yong','Kim');
+INSERT INTO "authors" VALUES(1839,'Gérard','Jaeger');
+INSERT INTO "authors" VALUES(1840,'John','Howe');
+INSERT INTO "authors" VALUES(1841,'Michèle','Byam');
+INSERT INTO "authors" VALUES(1842,'Cinzia','Ghigliano');
+INSERT INTO "authors" VALUES(1843,'Luca','Novelli');
+INSERT INTO "authors" VALUES(1844,'Mike J.','Corbishley');
+INSERT INTO "authors" VALUES(1845,'Alain','Duchesne');
+INSERT INTO "authors" VALUES(1846,'Thierry','Leguay');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 INSERT INTO "authors_backup" VALUES(1818,'Anne','Thies');
@@ -7228,7 +7240,7 @@ Les comètes ont-elles tué les dinosaures ?
 Satellites et sondes spatiales
 Pulsars, quasars et trous noirs
 Les Astéroïdes',157,10);
-INSERT INTO "books" VALUES(3732,'Champignons','1|1809',14,'Deux tomes',157,2);
+INSERT INTO "books" VALUES(3732,'Champignons d''Europe','1|1809',14,'Deux tomes',157,2);
 INSERT INTO "books" VALUES(3733,'Histoire générale de l''art','collective',24,'Deux tomes',157,2);
 INSERT INTO "books" VALUES(3734,'Dictionnaire analogique','collective',61,'',157,1);
 INSERT INTO "books" VALUES(3735,'365 jeux et activités pour tous les jours de l''année','collective',676,'',157,1);
@@ -7246,10 +7258,12 @@ INSERT INTO "books" VALUES(3745,'Chez nous au Moyen Âge','1|1827',24,'Castor Do
 INSERT INTO "books" VALUES(3746,'Le Livre de la ville','3|1828|1829|1830',20,'',157,1);
 INSERT INTO "books" VALUES(3747,'Histoire de l''économie','1|1831',677,'',157,1);
 INSERT INTO "books" VALUES(3748,'Dictionnaire de l''histoire de France','collective',188,'',157,1);
-INSERT INTO "books" VALUES(3749,'La Vie dans les cités antiques','collective',232,'',157,1);
-INSERT INTO "books" VALUES(3750,'Mythologie','collective',232,'Encyclopédie illustrée',157,1);
-INSERT INTO "books" VALUES(3751,'Corée','collective',232,'5000 ans de création artistique',157,1);
-INSERT INTO "books" VALUES(3752,'Qui mange qui','collective',232,'',157,1);
+INSERT INTO "books" VALUES(3749,'La Vie dans les cités antiques','2|1835|1836',157,'Athènes et Rome',157,1);
+INSERT INTO "books" VALUES(3750,'Mythologie','collective',678,'Encyclopédie illustrée',157,1);
+INSERT INTO "books" VALUES(3751,'Corée','2|1837|1838',679,'2000 ans de création artistique
+Collection « Aspects de l''art »
+Copyright Office du Livre, Fribourg',157,1);
+INSERT INTO "books" VALUES(3752,'Qui mange qui','collective',680,'La lutte pour la vie dans le monde animal',157,1);
 INSERT INTO "books" VALUES(3753,'La Vie quotidienne au temps des croisades','1|1818',4,'',157,1);
 INSERT INTO "books" VALUES(3754,'De bouche à oreille','2|1819|1820',20,'Le livre des images de la langue française',157,1);
 INSERT INTO "books" VALUES(3755,'Contes et légendes de Grande-Bretagne','1|1821',6,'',157,1);
@@ -7258,6 +7272,12 @@ INSERT INTO "books" VALUES(3757,'Les Mots-clés de la mythologie','1|1833',114,'
 INSERT INTO "books" VALUES(3758,'À table !','1|1834',20,'La fête gastronomique
 Découvertes Gallimard',157,1);
 INSERT INTO "books" VALUES(3759,'Quand les cathédrales étaient peintes','1|106',20,'Découvertes Gallimard',157,1);
+INSERT INTO "books" VALUES(3760,'Vespucci','2|1839|1840',681,'',157,1);
+INSERT INTO "books" VALUES(3761,'Armes et armures','1|1841',20,'',157,1);
+INSERT INTO "books" VALUES(3762,'Histoire de la chimie en bande dessinée','2|1842|1843',188,'',157,1);
+INSERT INTO "books" VALUES(3763,'Atlas historique de l''Empire romain','1|1844',188,'',157,1);
+INSERT INTO "books" VALUES(3764,'Le Mexique','collective',682,'Peuples et nations',157,1);
+INSERT INTO "books" VALUES(3765,'Petite fabrique de littérature','2|1845|1846',71,'',157,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8526,6 +8546,11 @@ INSERT INTO "books_backup" VALUES(3746,'Le Livre de la ville','collective',232,'
 INSERT INTO "books_backup" VALUES(3747,'Histoire de l''économie','collective',232,'',157,1);
 INSERT INTO "books_backup" VALUES(3748,'Dictionnaire de l''histoire de France','collective',232,'',157,1);
 INSERT INTO "books_backup" VALUES(3756,'La Vie quotidienne à Rome','1|1832',4,'',157,1);
+INSERT INTO "books_backup" VALUES(3732,'Champignons','1|1809',14,'Deux tomes',157,2);
+INSERT INTO "books_backup" VALUES(3749,'La Vie dans les cités antiques','collective',232,'',157,1);
+INSERT INTO "books_backup" VALUES(3750,'Mythologie','collective',232,'Encyclopédie illustrée',157,1);
+INSERT INTO "books_backup" VALUES(3751,'Corée','collective',232,'5000 ans de création artistique',157,1);
+INSERT INTO "books_backup" VALUES(3752,'Qui mange qui','collective',232,'',157,1);
 CREATE TABLE boxes (
 id INTEGER PRIMARY KEY,
 name TEXT,
@@ -9517,5 +9542,10 @@ INSERT INTO "publisher" VALUES(674,'Nouvelle Librairie de France');
 INSERT INTO "publisher" VALUES(675,'L''Illustration');
 INSERT INTO "publisher" VALUES(676,'ACE');
 INSERT INTO "publisher" VALUES(677,'Le Sorbier');
+INSERT INTO "publisher" VALUES(678,'Atlas');
+INSERT INTO "publisher" VALUES(679,'Bibliothèque des Arts');
+INSERT INTO "publisher" VALUES(680,'Balland');
+INSERT INTO "publisher" VALUES(681,'La Joie de lire');
+INSERT INTO "publisher" VALUES(682,'Time-Life');
 CREATE TABLE publisher_backup( id integer, name text);
 COMMIT;
