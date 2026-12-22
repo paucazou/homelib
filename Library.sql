@@ -1850,6 +1850,7 @@ INSERT INTO "authors" VALUES(1844,'Mike J.','Corbishley');
 INSERT INTO "authors" VALUES(1845,'Alain','Duchesne');
 INSERT INTO "authors" VALUES(1846,'Thierry','Leguay');
 INSERT INTO "authors" VALUES(1847,'Charles','Maquet');
+INSERT INTO "authors" VALUES(1848,'Chris','Scarre');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 INSERT INTO "authors_backup" VALUES(1818,'Anne','Thies');
@@ -7279,6 +7280,8 @@ INSERT INTO "books" VALUES(3762,'Histoire de la chimie en bande dessinée','2|18
 INSERT INTO "books" VALUES(3763,'Atlas historique de l''Empire romain','1|1844',188,'',157,1);
 INSERT INTO "books" VALUES(3764,'Le Mexique','collective',682,'Peuples et nations',157,1);
 INSERT INTO "books" VALUES(3765,'Petite fabrique de littérature','2|1845|1846',71,'',157,1);
+INSERT INTO "books" VALUES(3766,'Chronos','1|1848',22,'Une chronologie visuelle des temps anciens
+Des origines de l''homme à l''an 1500',137,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
