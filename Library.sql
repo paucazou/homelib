@@ -1851,6 +1851,9 @@ INSERT INTO "authors" VALUES(1845,'Alain','Duchesne');
 INSERT INTO "authors" VALUES(1846,'Thierry','Leguay');
 INSERT INTO "authors" VALUES(1847,'Charles','Maquet');
 INSERT INTO "authors" VALUES(1848,'Chris','Scarre');
+INSERT INTO "authors" VALUES(1849,'Jean-Yves','Dournon');
+INSERT INTO "authors" VALUES(1850,'Jean','Bouffartigue');
+INSERT INTO "authors" VALUES(1851,'Anne-Marie','Delrieu');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 INSERT INTO "authors_backup" VALUES(1818,'Anne','Thies');
@@ -7284,6 +7287,9 @@ INSERT INTO "books" VALUES(3766,'Chronos','1|1848',22,'Une chronologie visuelle 
 Des origines de l''homme à l''an 1500',137,1);
 INSERT INTO "books" VALUES(3767,'Théologie morale','1|1112',195,'Bref exposé à l''usage des membres du clergé et spécialement des confesseurs
 19e édition, 1948',135,1);
+INSERT INTO "books" VALUES(3768,'Mini encyclopédie des proverbes et dictons de France','2|1849|209',59,'Préface de Jean Dutourd, de l''Académie française
+1992',44,1);
+INSERT INTO "books" VALUES(3769,'Trésors des racines latines','2|1850|1851',2,'Collection « Le français retrouvé », 3',44,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
