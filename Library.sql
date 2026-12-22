@@ -7282,6 +7282,8 @@ INSERT INTO "books" VALUES(3764,'Le Mexique','collective',682,'Peuples et nation
 INSERT INTO "books" VALUES(3765,'Petite fabrique de littérature','2|1845|1846',71,'',157,1);
 INSERT INTO "books" VALUES(3766,'Chronos','1|1848',22,'Une chronologie visuelle des temps anciens
 Des origines de l''homme à l''an 1500',137,1);
+INSERT INTO "books" VALUES(3767,'Théologie morale','1|1112',195,'Bref exposé à l''usage des membres du clergé et spécialement des confesseurs
+19e édition, 1948',135,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
