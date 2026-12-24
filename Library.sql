@@ -1854,6 +1854,31 @@ INSERT INTO "authors" VALUES(1848,'Chris','Scarre');
 INSERT INTO "authors" VALUES(1849,'Jean-Yves','Dournon');
 INSERT INTO "authors" VALUES(1850,'Jean','Bouffartigue');
 INSERT INTO "authors" VALUES(1851,'Anne-Marie','Delrieu');
+INSERT INTO "authors" VALUES(1852,'Bertrand','Russell');
+INSERT INTO "authors" VALUES(1853,'Pär','Lagerkvist');
+INSERT INTO "authors" VALUES(1854,'Winston','Churchill');
+INSERT INTO "authors" VALUES(1855,'Halldór','Laxness');
+INSERT INTO "authors" VALUES(1856,'Juan Ramón','Jiménez');
+INSERT INTO "authors" VALUES(1857,'Boris','Pasternak');
+INSERT INTO "authors" VALUES(1858,'Albert','Dauzat');
+INSERT INTO "authors" VALUES(1859,'Jean','Dubois');
+INSERT INTO "authors" VALUES(1860,'Henri','Mitterand');
+INSERT INTO "authors" VALUES(1861,'Miguel','Pérez Fernández');
+INSERT INTO "authors" VALUES(1862,'Aurélie','Boissière');
+INSERT INTO "authors" VALUES(1863,'Catherine','Grandjean');
+INSERT INTO "authors" VALUES(1864,'Catherine','Virlouvet');
+INSERT INTO "authors" VALUES(1865,'Ivan','Bounine');
+INSERT INTO "authors" VALUES(1866,'Eugene','O''Neill');
+INSERT INTO "authors" VALUES(1867,'Roger','Martin du Gard');
+INSERT INTO "authors" VALUES(1868,'Frans Eemil','Sillanpää');
+INSERT INTO "authors" VALUES(1869,'Johannes V.','Jensen');
+INSERT INTO "authors" VALUES(1870,'Gabriela','Mistral');
+INSERT INTO "authors" VALUES(1871,'Hermann','Hesse');
+INSERT INTO "authors" VALUES(1872,'Thomas Stearns','Eliot');
+INSERT INTO "authors" VALUES(1873,'Salvatore','Quasimodo');
+INSERT INTO "authors" VALUES(1874,'Ivo','Andrić');
+INSERT INTO "authors" VALUES(1875,'Georges','Séféris');
+INSERT INTO "authors" VALUES(1876,'Henrik','Schück');
 CREATE TABLE authors_backup( id integer, christian_name text, last_name text);
 INSERT INTO "authors_backup" VALUES(842,'Jacques','Bainvile');
 INSERT INTO "authors_backup" VALUES(1818,'Anne','Thies');
@@ -7290,6 +7315,102 @@ INSERT INTO "books" VALUES(3767,'Théologie morale','1|1112',195,'Bref exposé �
 INSERT INTO "books" VALUES(3768,'Mini encyclopédie des proverbes et dictons de France','2|1849|209',59,'Préface de Jean Dutourd, de l''Académie française
 1992',44,1);
 INSERT INTO "books" VALUES(3769,'Trésors des racines latines','2|1850|1851',2,'Collection « Le français retrouvé », 3',44,1);
+INSERT INTO "books" VALUES(3770,'Monnaie de singe','1|81',672,'Collection « Prix Nobel de littérature », lauréat 1949
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3771,'Essais sceptiques','1|1852',672,'Collection « Prix Nobel de littérature », lauréat 1950
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3772,'Barabbas','1|1853',672,'Collection « Prix Nobel de littérature », lauréat 1951
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3773,'Le Désert de l''amour','1|789',672,'Collection « Prix Nobel de littérature », lauréat 1952
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3774,'Triomphe et tragédie','1|1854',672,'Collection « Prix Nobel de littérature », lauréat 1953
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles
+Deux volumes',158,2);
+INSERT INTO "books" VALUES(3775,'L''Adieu aux armes','1|973',672,'Collection « Prix Nobel de littérature », lauréat 1954
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3776,'Station atomique','1|1855',672,'Collection « Prix Nobel de littérature », lauréat 1955
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3777,'Platero et moi','1|1856',672,'Collection « Prix Nobel de littérature », lauréat 1956
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3778,'La Peste','1|384',672,'Collection « Prix Nobel de littérature », lauréat 1957
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3779,'Essai d''autobiographie','1|1857',672,'Collection « Prix Nobel de littérature », lauréat 1958
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',158,1);
+INSERT INTO "books" VALUES(3780,'Le Seigneur des Anneaux','1|9',20,'Intégrale
+Collection Folio',159,1);
+INSERT INTO "books" VALUES(3781,'La grande vie de Jésus-Christ','1|1623',392,'Volumes 5 à 7
+Même édition que les volumes 1 à 4 (étagère Quatrième)',159,3);
+INSERT INTO "books" VALUES(3782,'Mémoires d''un âne','1|394',4,'',159,1);
+INSERT INTO "books" VALUES(3783,'L''Auberge de l''ange gardien','1|394',284,'',159,1);
+INSERT INTO "books" VALUES(3784,'Nouveau dictionnaire des synonymes','collective',61,'',160,1);
+INSERT INTO "books" VALUES(3785,'Dictionnaire étymologique','3|1858|1859|1860',61,'',160,1);
+INSERT INTO "books" VALUES(3786,'Grammaire d''hébreu rabbinique','1|1861',246,'Méthode pratique avec corrigé des exercices
+Le corrigé des exercices annoncé est absent de cet exemplaire',160,1);
+INSERT INTO "books" VALUES(3787,'Atlas de l''histoire de France','1|50',2,'481-2005
+Sous la direction de Joël Cornette
+Cartographie d''Aurélie Boissière',160,1);
+INSERT INTO "books" VALUES(3788,'Atlas de la Méditerranée ancienne','3|1862|1863|1864',2,'Sous la direction de Joël Cornette',160,1);
+INSERT INTO "books" VALUES(3789,'Le Sacrement de l''amour ; L''Affaire du cornette Elaguine','1|1865',672,'Collection « Prix Nobel de littérature », lauréat 1933
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3790,'Feu Mathias Pascal','1|240',672,'Collection « Prix Nobel de littérature », lauréat 1934
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3791,'Théâtre choisi','1|1866',672,'Collection « Prix Nobel de littérature », lauréat 1936
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3792,'Jean Barois','1|1867',672,'Collection « Prix Nobel de littérature », lauréat 1937
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3793,'L''Exilée','1|712',672,'Collection « Prix Nobel de littérature », lauréat 1938
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3794,'Sainte Misère','1|1868',672,'Collection « Prix Nobel de littérature », lauréat 1939
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3795,'Histoires du Himmerland','1|1869',672,'Collection « Prix Nobel de littérature », lauréat 1944
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3796,'Poèmes choisis','1|1870',672,'Collection « Prix Nobel de littérature », lauréat 1945
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3797,'Siddhartha','1|1871',672,'Collection « Prix Nobel de littérature », lauréat 1946
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3798,'L''Immoraliste','1|73',672,'Collection « Prix Nobel de littérature », lauréat 1947
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3799,'Meurtre dans la cathédrale ; Quatre quatuors','1|1872',672,'Collection « Prix Nobel de littérature », lauréat 1948
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',161,1);
+INSERT INTO "books" VALUES(3800,'Poèmes','1|1873',672,'Collection « Prix Nobel de littérature », lauréat 1959
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',162,1);
+INSERT INTO "books" VALUES(3801,'Œuvre poétique','1|732',672,'Collection « Prix Nobel de littérature », lauréat 1960
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',162,1);
+INSERT INTO "books" VALUES(3802,'La Cour maudite','1|1874',672,'Collection « Prix Nobel de littérature », lauréat 1961
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',162,1);
+INSERT INTO "books" VALUES(3803,'Tortilla Flat','1|1642',672,'Collection « Prix Nobel de littérature », lauréat 1962
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',162,1);
+INSERT INTO "books" VALUES(3804,'Poèmes','1|1875',672,'Collection « Prix Nobel de littérature », lauréat 1963
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',162,1);
+INSERT INTO "books" VALUES(3805,'Nobel, l''homme et ses prix','1|1876',672,'Collection « Prix Nobel de littérature »
+Réalisée par les Presses du Compagnonnage
+Sélection des Éditions Rombaldi réservée à la Guilde des bibliophiles',162,1);
 CREATE TABLE books_backup( id integer, name text, author text, publisher integer, more text, box integer, volumes INTEGER);
 INSERT INTO "books_backup" VALUES(305,'365 expressions latines expliquées','collective',126,'Livre contenant des erreurs',16,NULL);
 INSERT INTO "books_backup" VALUES(5,'Précis d''Ancien Français','1|7',5,'Morphologie et syntaxe',1,NULL);
@@ -8727,6 +8848,11 @@ INSERT INTO "boxes" VALUES(154,'Nils Holgersson',41,3,'A');
 INSERT INTO "boxes" VALUES(155,'Prix Nobel 1911-1922',41,4,'A');
 INSERT INTO "boxes" VALUES(156,'Prix Nobel 1923-1932',42,4,'A');
 INSERT INTO "boxes" VALUES(157,'Universalis',38,5,'A');
+INSERT INTO "boxes" VALUES(158,'Monnaie de singe',43,1,'A');
+INSERT INTO "boxes" VALUES(159,'Ludolphe',43,2,'A');
+INSERT INTO "boxes" VALUES(160,'Atlas',43,3,'A');
+INSERT INTO "boxes" VALUES(161,'Le Sacrement de l''amour',44,1,'A');
+INSERT INTO "boxes" VALUES(162,'Quasimodo',44,2,'A');
 CREATE TABLE boxes_backup( id integer, name text, library integer, line integer, column text);
 INSERT INTO "boxes_backup" VALUES(128,'Augustinus',38,3,'A');
 INSERT INTO "boxes_backup" VALUES(140,'Shakespeare',39,1,'A');
@@ -8868,6 +8994,8 @@ INSERT INTO "libraries" VALUES(39,'Espagnole','Salon, à droite de la vierge de 
 INSERT INTO "libraries" VALUES(40,'Chêne','À côté de la fenêtre de la chambre d''amis',4,1);
 INSERT INTO "libraries" VALUES(41,'Aliborons','Deuxième à gauche en partant de la petite fenêtre de la chambre d''orgue',4,1);
 INSERT INTO "libraries" VALUES(42,'Léon XIII','Troisième à gauche en partant de la petite fenêtre de la chambre d''orgue',4,1);
+INSERT INTO "libraries" VALUES(43,'Faulkner','Chambre d''amis - Quatrième en partant de la fenêtre',4,1);
+INSERT INTO "libraries" VALUES(44,'Bunin','Chambre d''amis - Cinquième en partant de la fenêtre',4,1);
 CREATE TABLE libraries_backup( id integer, name text, place text, lines integer, columns integer);
 INSERT INTO "libraries_backup" VALUES(7,'Auguste','Bureau
 Première bibliothèque en partant de la gauche',3,1);
